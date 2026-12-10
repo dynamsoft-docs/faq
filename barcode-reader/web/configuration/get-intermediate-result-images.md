@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to get intermediate result images?
+title: How to get intermediate result images? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, intermediate result images
 description: How to get intermediate result images?
 needAutoGenerateSidebar: false

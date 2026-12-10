@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to create custom settings template?
+title: How to create custom settings template? - Dynamsoft Barcode Reader Server FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, DBR Introduction, General, runtime settings, template
 description: How to create custom settings template?
 needAutoGenerateSidebar: false

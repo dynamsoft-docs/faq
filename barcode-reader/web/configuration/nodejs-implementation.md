@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How do I create a NodeJS application using the SDK?
+title: How do I create a NodeJS application using the SDK? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, wasm, nodejs, server
 description: How do I create a NodeJS application using the SDK?
 needAutoGenerateSidebar: false

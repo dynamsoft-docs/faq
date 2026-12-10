@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Enable Debug Mode in DBR-JS | Dynamsoft
+title: Enable Debug Mode in DBR-JS | Dynamsoft - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, Magic Word, MIME
 description: Enable debug mode, upload custom JSON templates, save video frames, and customize scan settings in Dynamsoft Barcode Reader JS.
 needAutoGenerateSidebar: false

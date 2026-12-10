@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Simulator Support - DBR Mobile FAQs
+title: Simulator Support - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, Android, iOS, simulator, camera, support
 description: Does Dynamsoft Barcode Reader support simulator devices on Android and iOS?
 needAutoGenerateSidebar: true

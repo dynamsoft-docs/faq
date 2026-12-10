@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to Verify the Dynamsoft Barcode Reader Web SDK Version
+title: How to Verify the Dynamsoft Barcode Reader Web SDK Version - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, check version, current version
 description: Guide to identifying the installed version of Dynamsoft Barcode Reader Web SDK using module APIs, npm list commands, or CDN configuration.
 needAutoGenerateSidebar: false

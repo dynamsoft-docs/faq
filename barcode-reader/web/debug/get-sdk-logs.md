@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to get the logs for the SDK?
+title: How to get the logs for the SDK? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, logs
 description: How to get the logs for the SDK?
 needAutoGenerateSidebar: false

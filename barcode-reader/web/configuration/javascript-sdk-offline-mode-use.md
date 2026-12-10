@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to use the JavaScript SDK in offline mode?
+title: How to use the JavaScript SDK in offline mode? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Sales & Licensing, offline mode use
 description: How to use the JavaScript SDK in offline mode?
 needAutoGenerateSidebar: false

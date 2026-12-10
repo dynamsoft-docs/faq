@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: One-off vs Continuous Scanning - DBR Mobile FAQs
+title: One-off vs Continuous Scanning - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, Android, iOS, continuous scanning, single scan
 description: How can I implement continuous barcode scanning and single scan barcode scanning? - DBR Android & iOS FAQs.
 needAutoGenerateSidebar: true

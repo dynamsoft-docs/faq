@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to resolve error failed to read or write license buffer?
+title: How to resolve error failed to read or write license buffer? - Dynamsoft Barcode Reader Server FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, offline, license type
 description: How to resolve error failed to read or write license buffer?
 needAutoGenerateSidebar: false

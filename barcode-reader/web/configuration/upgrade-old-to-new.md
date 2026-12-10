@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How do you upgrade to a newer version of the SDK?
+title: How do you upgrade to a newer version of the SDK? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, upgrade, version
 description: How do you upgrade to a newer version of the SDK?
 needAutoGenerateSidebar: false

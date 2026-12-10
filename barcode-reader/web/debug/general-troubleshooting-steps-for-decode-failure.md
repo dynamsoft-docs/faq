@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: what are the general troubleshooting steps if I fail to scan barcodes from camera?
+title: what are the general troubleshooting steps if I fail to scan barcodes from camera? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Troubleshooting / User Cases, general troubleshooting, decode fails
 description: what are the general troubleshooting steps if I fail to scan barcodes from camera?
 needAutoGenerateSidebar: false

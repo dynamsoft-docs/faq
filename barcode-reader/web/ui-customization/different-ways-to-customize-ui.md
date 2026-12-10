@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What are the different ways to customize the UI?
+title: What are the different ways to customize the UI? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, customize ui
 description: What are the different ways to customize the UI?
 needAutoGenerateSidebar: false
