@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: App Size Impact - DBR Mobile FAQs
+title: App Size Impact - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, Android, iOS, app size, bundle size, native libraries
 description: Learn how integrating Dynamsoft Barcode Reader SDK affects the app size on Android and iOS.
 needAutoGenerateSidebar: true

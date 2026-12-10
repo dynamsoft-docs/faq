@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How do I remove the license warning or expiration pop-up in Dynamsoft Barcode Reader?
+title: How do I remove the license warning or expiration pop-up in Dynamsoft Barcode Reader? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, barcodeReader, barcodeScanner, pop-up window
 description: How do I remove the license warning or expiration pop-up in Dynamsoft Barcode Reader?
 needAutoGenerateSidebar: false

@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to stop the camera stream from opening right away after DBR-JS demo is loaded?
+title: How to stop the camera stream from opening right away after Dynamsoft Barcode Reader JS demo is loaded? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, stop camera stream, start scanning
 description: How to stop the camera stream from opening right away after DBR-JS demo is loaded?
 needAutoGenerateSidebar: false

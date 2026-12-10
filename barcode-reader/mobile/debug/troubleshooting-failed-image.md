@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Image Not Decoded - DBR iOS FAQs.
+title: Image Not Decoded - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, ios, template, driver license, settings
 description: How can I troubleshoot an image that fails to decode? - DBR iOS FAQs.
 needAutoGenerateSidebar: true

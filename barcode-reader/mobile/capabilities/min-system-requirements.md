@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Minimum System Requirements - DBR Mobile FAQs
+title: Minimum System Requirements - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, Android, iOS, requirements
 description: What are the minimum system requirements for Dynamsoft Barcode Reader on Android and iOS?
 needAutoGenerateSidebar: true

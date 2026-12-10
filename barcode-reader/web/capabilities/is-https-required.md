@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Is HTTPS absolutely required?
+title: Is HTTPS absolutely required? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, HTTPS
 description: Is HTTPS absolutely required?
 needAutoGenerateSidebar: false

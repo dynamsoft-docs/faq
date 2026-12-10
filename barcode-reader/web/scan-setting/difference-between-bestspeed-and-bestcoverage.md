@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What are the differences between the 'speed', 'coverage', 'balance', and 'single' runtime templates?
+title: What are the differences between the 'speed', 'coverage', 'balance', and 'single' runtime templates? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Troubleshooting / User Cases, speed, coverage
 description: What are the differences between the 'speed', 'coverage', 'balance', and 'single' runtime templates?
 needAutoGenerateSidebar: false
