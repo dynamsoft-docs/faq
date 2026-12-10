@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to handle non-English characters?
+title: How to handle non-English characters? - Dynamsoft Barcode Reader Server FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, DBR Introduction, messy characters, non-English characters
 description: How to handle non-English characters?
 needAutoGenerateSidebar: false

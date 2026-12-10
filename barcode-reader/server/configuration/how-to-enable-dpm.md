@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to enable DPM?
+title: How to enable DPM? - Dynamsoft Barcode Reader Server FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, enable DPM
 description: How to enable DPM?
 needAutoGenerateSidebar: false

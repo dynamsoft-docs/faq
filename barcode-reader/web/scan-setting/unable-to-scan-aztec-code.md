@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Why am I unable to scan an Aztec code in the helloworld sample?
+title: Why am I unable to scan an Aztec code in the helloworld sample? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, hello world sample, aztec code
 description: Why am I unable to scan an Aztec code in the helloworld sample?
 needAutoGenerateSidebar: false

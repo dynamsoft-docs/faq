@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What's in the dist Folder of dynamsoft-barcode-reader-bundle?
+title: What's in the dist Folder of dynamsoft-barcode-reader-bundle? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, JavaScript, tech basic, wasm, dist, files
 description: Overview of the dynamsoft-barcode-reader-bundle dist folder, covering JavaScript bundles, WebAssembly modules, worker scripts, and supporting assets.
 needAutoGenerateSidebar: false

@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Solve Page Freeze - DBR Mobile FAQs
+title: Solve Page Freeze - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, ios, android, freeze, page, license
 description: Why does the page sometimes freeze when I start the scanner? - DBR Mobile FAQs.
 needAutoGenerateSidebar: true

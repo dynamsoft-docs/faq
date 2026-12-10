@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to check the camera permissions programmatically in Dynamsoft Barcode Reader JavaScript SDK?
+title: How to check the camera permissions programmatically in Dynamsoft Barcode Reader JavaScript SDK? - Dynamsoft Barcode Reader Web FAQs
 keywords: JavaScript, JS, camera, permission
 description: How to check the camera permissions programmatically in Dynamsoft Barcode Reader JavaScript SDK?
 needAutoGenerateSidebar: false

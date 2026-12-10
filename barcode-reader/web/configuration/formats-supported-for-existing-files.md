@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What file/image formats are supported when reading barcodes from files in local memory?
+title: What file/image formats are supported when reading barcodes from files in local memory? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, files supported, pdf
 description: What file/image formats are supported when reading barcodes from files in local memory?
 needAutoGenerateSidebar: false
