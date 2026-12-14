@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What is the difference between BarcodeReader class and the BarcodeScanner class? Can they be used interchangeably?
+title: What is the difference between BarcodeReader class and the BarcodeScanner class? Can they be used interchangeably? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, barcodeReader, barcodeScanner
 description: What is the difference between BarcodeReader class and the BarcodeScanner class? Can they be used interchangeably?
 needAutoGenerateSidebar: false

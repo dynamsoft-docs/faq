@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How can I sort the barcodes of my image in reading order?
+title: How can I sort the barcodes of my image in reading order? - Dynamsoft Barcode Reader Server FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, DBR Introduction, General, sorting, reading order
 description: How can I sort the barcodes of my image in reading order?
 needAutoGenerateSidebar: false

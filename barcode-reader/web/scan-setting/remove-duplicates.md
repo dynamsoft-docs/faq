@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to Reduce Duplicate Scans and Optimize Scan Usage
+title: How to Reduce Duplicate Scans and Optimize Scan Usage - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, JavaScript, tech basic, scans, duplicate, re-reads
 description: How to Reduce Duplicate Scans and Optimize Scan Usage
 needAutoGenerateSidebar: false

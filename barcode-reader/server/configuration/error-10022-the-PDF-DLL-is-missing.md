@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to resolve error -10022 the PDF DLL is missing?
+title: How to resolve error -10022 the PDF DLL is missing? - Dynamsoft Barcode Reader Server FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Dependency, General, pdf, missing
 description: How to resolve error -10022 the PDF DLL is missing?
 needAutoGenerateSidebar: false

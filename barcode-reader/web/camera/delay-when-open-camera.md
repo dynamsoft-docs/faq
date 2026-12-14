@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to get rid of the delay when opening the camera?
+title: How to get rid of the delay when opening the camera? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, delay,camera,loadwasm
 description: How to get rid of the delay when opening the camera?
 needAutoGenerateSidebar: false

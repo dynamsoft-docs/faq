@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to Resolve Camera Cannot Open in PWA Using Dynamsoft Barcode Reader on iOS
+title: How to Resolve Camera Cannot Open in PWA Using Dynamsoft Barcode Reader on iOS - Dynamsoft Barcode Reader Web FAQs
 description: Camera Cannot Open in PWA Using Dynamsoft Barcode Reader on iOS
 keywords: PWA, iOS, camera, javascript, js
 needAutoGenerateSidebar: false

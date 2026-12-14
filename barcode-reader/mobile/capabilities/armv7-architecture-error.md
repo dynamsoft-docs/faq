@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Architecture armv7 Error - DBR iOS FAQs.
+title: Architecture armv7 Error - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, ios, armv7, undefined symbols
 description: How can I solve the "Undefined symbols for architecture armv7" error when building on iOS? - DBR iOS FAQs.
 needAutoGenerateSidebar: true

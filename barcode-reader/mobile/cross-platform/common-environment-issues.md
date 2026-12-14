@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Common Environment Issues - Dynamsoft Barcode Reader for MAUI
+title: Common Environment Issues - Dynamsoft Barcode Reader Mobile FAQs
 description: This page introduce how to solve common environment issues when using Dynamsoft Barcode Reader MAUI SDK.
 keywords: FAQ, maui, common environment issues
 needAutoGenerateSidebar: true

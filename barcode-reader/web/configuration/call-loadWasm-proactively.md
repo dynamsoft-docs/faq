@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Do we have to call loadWasm proactively?
+title: Do we have to call loadWasm proactively? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, loadWasm
 description: Do we have to call loadWasm proactively?
 needAutoGenerateSidebar: false

@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: When is singleFrameMode enabled?
+title: When is singleFrameMode enabled? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, singleFrameMode
 description: When is singleFrameMode enabled?
 needAutoGenerateSidebar: false

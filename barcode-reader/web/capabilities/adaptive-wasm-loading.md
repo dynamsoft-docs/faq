@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: About Adaptive WebAssembly (Wasm) Loading
+title: About Adaptive WebAssembly (Wasm) Loading - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, JavaScript, tech basic, wasm, loading
 description: Learn how Adaptive WebAssembly loading works in Dynamsoft Barcode Reader Web, including Baseline, SIMD, and SIMD-Pthread Wasm variants and performance optimization.
 needAutoGenerateSidebar: false

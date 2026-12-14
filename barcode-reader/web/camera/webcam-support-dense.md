@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Why isn't my webcam reading the barcode on my driver's license or ID card?
+title: Why isn't my webcam reading the barcode on my driver's license or ID card? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, webcam, driver license, ID
 description: Why isn't my webcam reading the barcode on my driver's license or ID card?
 needAutoGenerateSidebar: false

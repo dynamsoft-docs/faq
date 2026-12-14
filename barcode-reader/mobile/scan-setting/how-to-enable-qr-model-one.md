@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: QR Code Model 1 - DBR Mobile FAQs
+title: QR Code Model 1 - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile demo, QR code, model 1, Android, iOS
 description: How can I enable QR Code Model 1 support in BarcodeScannerX? - DBR Mobile FAQs
 needAutoGenerateSidebar: true

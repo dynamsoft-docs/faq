@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What are the differences between the compact edition and the full edition?
+title: What are the differences between the compact edition and the full edition? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, compact edition, full edition
 description: What are the differences between the compact edition and the full edition?
 needAutoGenerateSidebar: false

@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How can I hide the laser bar and Dynamsoft message in the default UI of the BarcodeScanner?
+title: How can I hide the laser bar and Dynamsoft message in the default UI of the BarcodeScanner? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, barcodeReader, barcodeScanner, hide, UI
 description: How can I hide the laser bar and Dynamsoft message in the default UI of the BarcodeScanner?
 needAutoGenerateSidebar: false

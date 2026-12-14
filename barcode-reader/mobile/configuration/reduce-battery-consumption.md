@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Reduce battery consumption - DBR Mobile FAQs
+title: Reduce battery consumption - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, Android, iOS, battery, consumption
 description: Learn how to reduce battery consumption in Android and iOS apps using Dynamsoft Barcode Reader.
 needAutoGenerateSidebar: true

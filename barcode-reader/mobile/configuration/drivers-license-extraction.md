@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Read Driver's License - DBR Mobile FAQs
+title: Read Driver's License - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, Android, iOS, PDF417, driver license, decode, parser
 description: Can I extract the driver’s information from a PDF417 barcode? - DBR Android & iOS FAQs.
 needAutoGenerateSidebar: true

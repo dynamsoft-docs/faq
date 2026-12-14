@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Import Settings from Barcode Scanner X - DBR Mobile FAQs
+title: Import Settings from Barcode Scanner X - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, android, template, scanner settings
 description: How do I import settings from the Barcode Scanner X app into my own Android app? - DBR Mobile FAQs.
 needAutoGenerateSidebar: true

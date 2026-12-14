@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What are the pros and cons of using the CDN?
+title: What are the pros and cons of using the CDN? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, CDN
 description: What are the pros and cons of using the CDN?
 needAutoGenerateSidebar: false

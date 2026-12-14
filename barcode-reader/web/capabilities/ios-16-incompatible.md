@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Why is the Javascript SDK not recognizing any barcodes on iOS 16.4?
+title: Why is the Javascript SDK not recognizing any barcodes on iOS 16.4? - Dynamsoft Barcode Reader Web FAQs
 keywords: iOS, incompatible, JS, V7.5.0, V8.8.7
 description: Why is the Javascript SDK not recognizing any barcodes on iOS 16.4?
 needAutoGenerateSidebar: false

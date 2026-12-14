@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to change the domain binding of a product key?
+title: How to change the domain binding of a product key? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, JavaScript, tech basic, domain binding, product key
 description: How to change the domain binding of a product key?
 needAutoGenerateSidebar: false

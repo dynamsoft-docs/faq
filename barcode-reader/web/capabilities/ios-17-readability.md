@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How do I resolve the issue of the Barcode Reader not recognizing any barcodes via video in iOS 16.7 or 17?
+title: How do I resolve the issue of the Barcode Reader not recognizing any barcodes via video in iOS 16.7 or 17? - Dynamsoft Barcode Reader Web FAQs
 keywords: iOS, incompatible, JS, 16.7, 17
 description: How do I resolve the issue of the Barcode Reader not recognizing any barcodes via video in iOS 16.7 or 17?
 needAutoGenerateSidebar: false

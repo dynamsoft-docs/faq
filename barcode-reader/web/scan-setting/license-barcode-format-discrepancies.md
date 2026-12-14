@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Why is there a difference between the barcode formats listed under the 1D license and those shown on the website?
+title: Why is there a difference between the barcode formats listed under the 1D license and those shown on the website? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, license, barcode format, BF_ONED, 1D license
 description: Understanding the discrepancies between licensed 1D barcode formats and website documentation
 needAutoGenerateSidebar: false

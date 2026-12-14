@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: How to add/remove a "beep" sound once a barcode is found?
+title: How to add/remove a "beep" sound once a barcode is found? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, JavaScript, tech basic, beep, sound
 description: How to add/remove a "beep" sound once a barcode is found?
 needAutoGenerateSidebar: false

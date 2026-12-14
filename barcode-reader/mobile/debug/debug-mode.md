@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Debug Mode - DBR Mobile FAQs
+title: Debug Mode - Dynamsoft Barcode Reader Mobile FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, debug mode, ios, android
 description: How to use Debug Mode in Barcode Scanner X? - DBR Mobile FAQs.
 needAutoGenerateSidebar: true

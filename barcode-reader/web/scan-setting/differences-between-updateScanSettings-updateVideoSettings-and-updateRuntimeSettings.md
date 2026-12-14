@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: What are the differences between updateScanSettings/updateVideoSettings/updateRuntimeSettings?
+title: What are the differences between updateScanSettings/updateVideoSettings/updateRuntimeSettings? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, updateScanSettings, updateVideoSettings, updateRuntimeSettings
 description: What are the differences between updateScanSettings/updateVideoSettings/updateRuntimeSettings?
 needAutoGenerateSidebar: false

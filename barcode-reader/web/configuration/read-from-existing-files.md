@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: Can I read barcodes from existing files?
+title: Can I read barcodes from existing files? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, existing file
 description: Can I read barcodes from existing files?
 needAutoGenerateSidebar: false
