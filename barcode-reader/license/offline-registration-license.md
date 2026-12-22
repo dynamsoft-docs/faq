@@ -8,4 +8,4 @@ needAutoGenerateSidebar: false
 
 # How to use offline registration license type?
 
-{% include shared/license/offline-registration-license.md license_setup_links="[Set the license in the code](https://www.dynamsoft.com/barcode-reader/docs/core/license-activation/#set-the-license-in-the-code)" %}
+{% include shared/license/offline-registration-license.md %}

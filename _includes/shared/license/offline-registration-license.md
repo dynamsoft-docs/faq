@@ -15,11 +15,7 @@ Under **License Server Type**, select **No License Server. Register Offline Devi
 
 ## 2. Get the offline device's UUID
 
-On the **License Details** page, click **Add Device** under **Registered Devices**. How you get the UUID depends on the device's platform.
-
-### Windows and Linux
-
-In the dialog, download the GenerateUUID tool for your device's operating system and processor.
+On the **License Details** page, click **Add Device** under **Registered Devices**. In the dialog, download the GenerateUUID tool for your device's operating system and processor.
 
 ![Add Device button and GenerateUUID downloads for Windows, Linux x64, and Linux arm64]({{site.assets}}license/add-device.png)
 
@@ -43,17 +39,11 @@ Copy the UUID from the output. For example, if the tool prints `SoftbindUUID:230
 > print(uuid)
 > ```
 
-### Android, iOS, and JavaScript
-
-The GenerateUUID tool isn't available for these platforms. Before you start, [contact Dynamsoft](https://www.dynamsoft.com/contact/) to confirm that your license supports manual offline registration on your platform.
-
-If it does, get the UUID by calling `LicenseManager.getDeviceUUID` in your app on the offline device. See the API reference for [Android](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/android/api-reference/license/license-manager.html#getdeviceuuid), [iOS](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/ios/api-reference/license/license-manager.html#getdeviceuuid), or [JavaScript](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/license/license-manager.html#getdeviceuuid).
-
 ## 3. Register the device and set the license
 
 1. Return to the **Add Device** dialog in the Customer Portal. Enter the **UUID** and **Device Name**, then click **Submit**.
 2. Under **Registered Devices**, copy the **Authorization String** for that device. This string is the device's license key.
-3. Use the key in your application as described in {{ include.license_setup_links }}.
+3. Use the key in your application as described in [Set the license in the code](https://www.dynamsoft.com/barcode-reader/docs/core/license-activation/#set-the-license-in-the-code).
 
 > [!NOTE]
 > If multiple user accounts share a license on the same device, move the `.Dynamsoft` folder to a shared location, such as `/home/shared/.Dynamsoft`. Give every account that runs the SDK **read and write access** to the folder and its contents. Otherwise, license initialization can fail because the SDK can't read or update the license cache.
