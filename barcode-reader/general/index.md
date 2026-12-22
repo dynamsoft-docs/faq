@@ -15,6 +15,7 @@ Please use the links below to find answers to common questions and configuration
 - [How to avoid incorrect barcode results?](avoid-incorrect-barcode-results.html)
 - [CODE_128 decoding returns an extra byte?](code-128-extra-trailing-byte.html)
 - [Check Current Version](check-current-version.html)
+- [How do the versions of Dynamsoft Barcode Reader and Dynamsoft Capture Vision relate?](barcode-reader-and-capture-vision-versions.html)
 - [Different Editions of DBR](different-editions-of-dbr.html)
 - [How to scan US driver's license?](scan-us-drivers-license.html)
 - [Supported Barcode Formats](supported-barcode-formats.html)
