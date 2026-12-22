@@ -30,7 +30,8 @@ Copy the UUID from the output. For example, if the tool prints `SoftbindUUID:230
 > You can also get the UUID on the offline device using the Python SDK's [`LicenseManager.get_device_uuid`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#get_device_uuid) method:
 >
 > ```python
-> from dynamsoft_capture_vision_bundle import LicenseManager
+> # If you installed dynamsoft_capture_vision_bundle, import from that package instead.
+> from dynamsoft_barcode_reader_bundle import LicenseManager
 >
 > error_code, error_message, uuid = LicenseManager.get_device_uuid(1)
 > if error_code != 0:
@@ -48,7 +49,8 @@ Copy the UUID from the output. For example, if the tool prints `SoftbindUUID:230
 > If multiple user accounts share a license on the same device, move the `.Dynamsoft` folder to a location all those accounts can access, such as `/home/shared/.Dynamsoft`. In each application, set the license cache path to the **parent directory** before initializing the license. In Python, use [`LicenseManager.set_license_cache_path`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#set_license_cache_path):
 >
 > ```python
-> from dynamsoft_capture_vision_bundle import LicenseManager
+> # If you installed dynamsoft_capture_vision_bundle, import from that package instead.
+> from dynamsoft_barcode_reader_bundle import LicenseManager
 >
 > LicenseManager.set_license_cache_path("/home/shared")
 > ```
