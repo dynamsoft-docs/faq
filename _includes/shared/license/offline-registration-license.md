@@ -27,7 +27,9 @@ Transfer the tool to the **offline device** and run it there:
 Copy the UUID from the output. For example, if the tool prints `SoftbindUUID:230e089a-7dc3-4caa-9c77-f7cc6d567f9b`, copy only `230e089a-7dc3-4caa-9c77-f7cc6d567f9b`.
 
 > [!NOTE]
-> You can also get the UUID on the offline device using the Python SDK's [`LicenseManager.get_device_uuid`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#get_device_uuid) method:
+> You can also get the UUID in code on the offline device. Do this before initializing the license. If your application uses a custom license cache path, set that path first.
+>
+> For mobile and web apps, use `LicenseManager.getDeviceUUID` for [Android](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/android/api-reference/license/license-manager.html#getdeviceuuid), [iOS](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/ios/api-reference/license/license-manager.html#getdeviceuuid), or [JavaScript](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/license/license-manager.html#getdeviceuuid). In Python, use [`LicenseManager.get_device_uuid`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#get_device_uuid):
 >
 > ```python
 > # If you installed dynamsoft_capture_vision_bundle, import from that package instead.
