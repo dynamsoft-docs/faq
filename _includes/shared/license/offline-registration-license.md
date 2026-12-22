@@ -43,14 +43,18 @@ Copy the UUID from the output. For example, if the tool prints `SoftbindUUID:230
 
 1. Return to the **Add Device** dialog in the Customer Portal. Enter the **UUID** and **Device Name**, then click **Submit**.
 2. Under **Registered Devices**, copy the **Authorization String** for that device. This string is the device's license key.
-3. Use the key in your application as described in [Set the license in the code](https://www.dynamsoft.com/barcode-reader/docs/core/license-activation/#set-the-license-in-the-code).
+3. Use the key in your application as described in {{ include.license_setup_links }}.
 
 > [!NOTE]
-> If multiple user accounts share a license on the same device, move the `.Dynamsoft` folder to a location all those accounts can access, such as `/home/shared/.Dynamsoft`. In each application, set the license cache path to the **parent directory** before initializing the license. In Python, use [`LicenseManager.set_license_cache_path`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#set_license_cache_path):
+> If multiple user accounts share a license on the same device, move the `.Dynamsoft` folder to a shared location, such as `/home/shared/.Dynamsoft`. Give every account that runs the SDK **read and write access** to the folder and its contents. Otherwise, license initialization can fail because the SDK can't read or update the license cache.
+>
+> In each application, set the license cache path to the **parent directory** before initializing the license. In Python, use [`LicenseManager.set_license_cache_path`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#set_license_cache_path):
 >
 > ```python
 > # If you installed dynamsoft_capture_vision_bundle, import from that package instead.
 > from dynamsoft_barcode_reader_bundle import LicenseManager
 >
-> LicenseManager.set_license_cache_path("/home/shared")
+> error_code, error_message = LicenseManager.set_license_cache_path("/home/shared")
+> if error_code != 0:
+>     raise RuntimeError(error_message)
 > ```
