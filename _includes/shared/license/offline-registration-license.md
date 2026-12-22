@@ -1,130 +1,54 @@
-You can follow the steps below to manually register the device and get the license key for each device:
+Use the Customer Portal on a computer with internet access to register each offline device. You'll need the device's unique identifier (UUID) to get its license key.
 
-1. Log in [Customer Portal](https://www.dynamsoft.com/customer/license/fullLicense) -> Click the Activate button to activate the license
-   ![activate]({{site.assets}}license/activate.jpg)
+## 1. Activate the license for offline use
 
-2. Select the 3rd option "No License Server. Register Offline Device(s) Manually" and click Activate.
-   ![offline-activate]({{site.assets}}license/offline-activate.jpg)
+Sign in to the [Customer Portal](https://www.dynamsoft.com/customer/license/fullLicense) and go to **Order** → **Full License**. Find your **License Item** and click **Activate**.
 
-3. Click the Add Device button then it will pop up a dialog. Download the tool from the pop up.
-   ![uuid-tool]({{site.assets}}license/uuid-tool.jpg)
+![Activate button next to the license item]({{site.assets}}license/activate.png)
 
-4. Unzip the file and run the GenerateUUID tool on the device to be registered and get the UUID.<br>
+Under **License Server Type**, select **No License Server. Register Offline Device(s) Manually.** Then click **Activate**.
 
-For Windows:<br>
--Open Command Prompt (cmd.exe)<br>
--Change the working directory to the one where GenerateUUID.exe is<br>
--Run the command `GenerateUUID.exe`<br>
-The returned string, e.g. 8ECCA3B6-66F9-4fd6-B6B6-308C874140C6, is the machine ID.<br>
-![uuid]({{site.assets}}license/uuid.jpg)<br>
+![Activate License form with manual offline registration selected]({{site.assets}}license/offline-activate.png)
 
-For Linux:<br>
--Open Terminal<br>
--Change the working directory to the one where GenerateUUID.exe is<br>
--Run the command ` sudo chmod 777 GenerateUUID`<br>
--After inputting the password, run `./GenerateUUID`<br>
+> [!NOTE]
+> The **Connect to Dynamsoft's License Server** option requires each device to connect over the internet to Dynamsoft's license server hosted on Amazon Web Services (AWS).
 
-You will see the generated UUID like this (the ID should be different)<br>
-SoftbindUUID:230e089a-7dc3-4caa-9c77-f7cc6d567f9b<br>
-"230e089a-7dc3-4caa-9c77-f7cc6d567f9b" is the generated UUID. You can now use it to register the device and get an Authorization String for it.<br>
+## 2. Get the offline device's UUID
 
-> Note: If your device is an arm based architecture, please use get device uuid API to generate the uuid:
+On the **License Details** page, click **Add Device** under **Registered Devices**. In the dialog, download the GenerateUUID tool for your device's operating system and processor.
+
+![Add Device button and GenerateUUID downloads for Windows, Linux x64, and Linux arm64]({{site.assets}}license/add-device.png)
+
+Transfer the tool to the **offline device** and run it there:
+
+- **Windows:** Open Command Prompt in the folder containing the tool and run `GenerateUUID.exe`.
+- **Linux (x64 or arm64):** Extract the archive and open a terminal in the extracted folder. Run `chmod u+x GenerateUUID`, then `./GenerateUUID`.
+
+Copy the UUID from the output. For example, if the tool prints `SoftbindUUID:230e089a-7dc3-4caa-9c77-f7cc6d567f9b`, copy only `230e089a-7dc3-4caa-9c77-f7cc6d567f9b`.
+
+> [!NOTE]
+> You can also get the UUID on the offline device using the Python SDK's [`LicenseManager.get_device_uuid`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#get_device_uuid) method:
 >
 > ```python
-> # sample code in python
-> print(BarcodeReader.get_device_uuid(1))
+> from dynamsoft_capture_vision_bundle import LicenseManager
+>
+> error_code, error_message, uuid = LicenseManager.get_device_uuid(1)
+> if error_code != 0:
+>     raise RuntimeError(error_message)
+> print(uuid)
 > ```
 
-> Note: If you want multiple users in operating system to use the license, you will need to move the .Dynamsoft folder to a path where all the users can access. Let us say `/Home/shared/.Dynamsoft`.
-> For all the programs in the devices, you will need to set the license cache path to `/Home/shared` before initialize the license
+## 3. Register the device and set the license
+
+1. Return to the **Add Device** dialog in the Customer Portal. Enter the **UUID** and **Device Name**, then click **Submit**.
+2. Under **Registered Devices**, copy the **Authorization String** for that device. This string is the device's license key.
+3. Use the key in your application as described in [Set the license in the code](https://www.dynamsoft.com/barcode-reader/docs/core/license-activation/#set-the-license-in-the-code).
+
+> [!NOTE]
+> If multiple user accounts share a license on the same device, move the `.Dynamsoft` folder to a location all those accounts can access, such as `/home/shared/.Dynamsoft`. In each application, set the license cache path to the **parent directory** before initializing the license. In Python, use [`LicenseManager.set_license_cache_path`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/license/license-manager.html?product=dbr&lang=python#set_license_cache_path):
 >
 > ```python
-> # set license cache path before initialize the license
-> BarcodeReader.set_license_cache_path("/Home/shared")
+> from dynamsoft_capture_vision_bundle import LicenseManager
+>
+> LicenseManager.set_license_cache_path("/home/shared")
 > ```
-
-5. Input the generated UUID and device name and click Submit.
-   ![submit-uuid]({{site.assets}}license/submit-uuid.jpg)
-
-6. Then an authorization string will be generated. This string is the license for this device. Copy the license and set it in the code
-   ![cp-license]({{site.assets}}license/cp-license.jpg)
-
-Code snippet in JavaScript:
-
-```javascript
-Dynamsoft.DBR.BarcodeScanner.license = "DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…";
-let scanner = await Dynamsoft.DBR.BarcodeScanner.createInstance();
-```
-
-Code snippet in C:
-
-```C
-  char errorBuf[512];
-  DBR_InitLicense("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…", errorBuf, 512);
-  void* barcodeReader = DBR_CreateInstance();
-  // add further process
-```
-
-Code snippet in C++
-
-```C++
-  char errorBuf[512];
-  dynamsoft::dbr::CBarcodeReader::InitLicense("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL …", errorBuf, 512);
-  CBarcodeReader* reader = new CBarcodeReader();
-  // add further process
-```
-
-Code snippet in C#:
-
-```C#
-string errorMsg;
-  BarcodeReader.InitLicense("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…", out errorMsg);
-  BarcodeReader reader = new BarcodeReader();
-  // add further process
-```
-
-Code snippet in Java:
-
-```Java
-  BarcodeReader.initLicense("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…");
-  BarcodeReader reader = new BarcodeReader();
-  // add further process
-```
-
-Code snippet in Python:
-
-```Python
-error = BarcodeReader.init_license("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…")
-dbr = BarcodeReader()
-```
-
-Code snippet in Android SDK:
-
-```java
-BarcodeReader.initLicense("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…", new DBRLicenseVerificationListener() {
-  @Override
-  public void DBRLicenseVerificationCallback(boolean isSuccessful, Exception e) {
-// Add your code for license verification.
-  }
-});
-```
-
-Code snippet in Objective-C:
-
-```Objective-C
-[DynamsoftBarcodeReader initLicense:@" DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…" verificationDelegate:self];
-- (void)DBRLicenseVerificationCallback:(bool)isSuccess error:(NSError *)error
-{
-  // Add your code for license verification.
-}
-```
-
-Code snippet in Swift:
-
-```Swift
-DynamsoftBarcodeReader.initLicense("DLC2+4LgkxoZik5yCuJxMDneqJPVQZJROL…", verificationDelegate: self)
-func dbrLicenseVerificationCallback(_ isSuccess: Bool, error: Error?)
-{
-  // Add your code for license verification.
-}
-```
