@@ -41,7 +41,7 @@ Rules:
 
 Published FAQs are regular Markdown pages under each product path. For an answer reused across products, keep the frontmatter and question H1 in each page and put only the answer body in `_includes/shared/`; include it with `{% include shared/<file>.md %}`. Edit the include for shared answer changes, and keep each product section’s `index.md` linked to its own page. Do not use filesystem symlinks. The two product license sections share `_includes/shared/license/` for their answers; there is no bare `license/` section.
 
-The shared offline-registration answer references six screenshots through `{{site.assets}}license/`. Their only source files are in `assets/license/`; do not add copies in either product license directory.
+The shared offline-registration answer references three screenshots through `{{site.assets}}license/`. Their only source files are in `assets/license/`; do not add copies in either product license directory.
 
 ## Archived content (`*/archive/*`)
 
