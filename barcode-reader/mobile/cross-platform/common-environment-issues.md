@@ -23,12 +23,12 @@ Remove the iOS platform from your project via the project file.
 ```xml
 <PropertyGroup>
     <!-- Remove iOS and desktop platforms from your TargetFrameworks. -->
-    <!-- <TargetFrameworks>net8.0-android;net8.0-ios;net8.0-maccatalyst</TargetFrameworks> -->
-    <TargetFrameworks>net8.0-android</TargetFrameworks>
+    <!-- <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst</TargetFrameworks> -->
+    <TargetFrameworks>net10.0-android</TargetFrameworks>
 
     <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
     <!-- Remove the iOS platforms from the SupportedOSPlatformVersion. -->
-    <!-- <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion> -->
+    <!-- <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">13.0</SupportedOSPlatformVersion> -->
 </PropertyGroup>
 ```
 
@@ -41,7 +41,7 @@ Adding the library via project file can ignore the 260 character limitation but 
     ...
     <ItemGroup>
         ...
-        <PackageReference Include="Dynamsoft.BarcodeReaderBundle.Maui" Version="10.2.1101" />
+        <PackageReference Include="Dynamsoft.BarcodeReaderBundle.Maui" Version="11.6.6000" />
     </ItemGroup>
 </Project>
 ```
@@ -52,24 +52,24 @@ Open the **Package Manager Console** and run the following commands:
 dotnet build
 ```
 
-## error NU1202: Package Dynamsoft.BarcodeReaderBundle.Maui 10.2.1101 is not compatible with net8.0-windows10.0.19041
+## error NU1202: Package Dynamsoft.BarcodeReaderBundle.Maui is not compatible with net10.0-windows10.0.19041
 
 You may find similar issues like:
 
-- "not compatible with net8.0-windows10.0.19041"
-- "not compatible with net8.0-maccatalyst17.2"
+- "not compatible with net10.0-windows10.0.19041"
+- "not compatible with net10.0-maccatalyst"
 
 Currently, `Dynamsoft.BarcodeReaderBundle.Maui` library doesn't support desktop environment. You have to remove them from your project.
 
 ```xml
 <PropertyGroup>
-    <!-- Remove ";net8.0-maccatalyst" from your TargetFrameworks. -->
-    <!-- <TargetFrameworks>net8.0-android;net8.0-ios;net8.0-maccatalyst</TargetFrameworks> -->
-    <TargetFrameworks>net8.0-android;net8.0-ios</TargetFrameworks>
-    <!-- Remove "net8.0-windows10.0.19041.0" from your TargetFrameworks. -->
-    <!-- <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net8.0-windows10.0.19041.0</TargetFrameworks> -->
+    <!-- Remove ";net10.0-maccatalyst" from your TargetFrameworks. -->
+    <!-- <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst</TargetFrameworks> -->
+    <TargetFrameworks>net10.0-android;net10.0-ios</TargetFrameworks>
+    <!-- Remove "net10.0-windows10.0.19041.0" from your TargetFrameworks. -->
+    <!-- <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks> -->
 
-    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">11.0</SupportedOSPlatformVersion>
+    <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'ios'">13.0</SupportedOSPlatformVersion>
     <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">21.0</SupportedOSPlatformVersion>
     <!-- Remove the unsupported platforms from the SupportedOSPlatformVersion. -->
     <!-- <SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'maccatalyst'">13.1</SupportedOSPlatformVersion> -->

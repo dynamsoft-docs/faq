@@ -12,7 +12,7 @@ noTitleIndex: true
 
 This page provides you a possible solution when your project build fails after implementing the code obfuscation.
 
-Generally, you don't have to add any configurations when shrinking your code because **proguard rule** is already configured in the aar. However, if your build still fails after shrinking code, you can try to add the following code in the **proguard-rule.pro** file of your project.
+Generally, you don't have to add any configurations when shrinking your code because **proguard rule** is already configured in the aar. However, if your build still fails after shrinking code, you can try to add the following code in the **proguard-rules.pro** file of your project.
 
 ```bash
 -keep class com.dynamsoft.dbr.** { *; }

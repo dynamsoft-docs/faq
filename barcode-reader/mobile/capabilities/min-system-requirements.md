@@ -18,7 +18,7 @@ Dynamsoft Barcode Reader (DBR) supports a variety of Android and iOS environment
 | ----------------------------- | ------------------------------------------- |
 | **Supported OS**              | Android 5.0 (API Level 21) or higher        |
 | **Supported ABI**             | `armeabi-v7a`, `arm64-v8a`, `x86`, `x86_64` |
-| **Java Version**              | Java 8                                      |
+| **Java Version**              | JDK 17 or higher                            |
 | **Simulator Support**         | Yes                                         |
 | **Unsupported Architectures** | None                                        |
 
@@ -37,6 +37,7 @@ Dynamsoft Barcode Reader (DBR) supports a variety of Android and iOS environment
 > 💡 **Note for iOS**:
 >
 > - Use `.xcframework` when testing in the iOS Simulator.
+> - Starting with DynamsoftBarcodeReaderBundle 11.6.1000, barcode localization with neural network models requires a deployment target of iOS 16 or higher.
 > - Avoid building for `armv7` as it is not supported by DBR.
 
 ---
