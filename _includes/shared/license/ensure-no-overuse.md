@@ -16,7 +16,7 @@ The standard way to use a concurrent instance license is:
     // Set the license count you purchased
     CLicenseManager::SetMaxConcurrentInstanceCount(licenseCount);
     errorCode = CLicenseManager::InitLicense("YOUR-LICENSE-KEY", errorMsg, 512);
-    if (errorCode != EC_OK)
+    if (errorCode != EC_OK && errorCode != EC_LICENSE_WARNING)
         cout << "License initialization error: " << errorMsg << endl;
     CCaptureVisionRouter *cvRouter = new CCaptureVisionRouter;
     // Update parameter maxParallelTasks
@@ -32,9 +32,9 @@ The standard way to use a concurrent instance license is:
     int licenseCount = YOUR-PURCHASED-LICENSE-COUNT;
     int errorCode = 0;
     string errorMsg;
-    errorCode = LicenseManager.InitLicense("YOUR-LICENSE-KEY", out errorMsg);
     LicenseManager.SetMaxConcurrentInstanceCount(licenseCount);
-    if (errorCode != (int)EnumErrorCode.EC_OK && errorCode != (int)EnumErrorCode.EC_LICENSE_CACHE_USED)
+    errorCode = LicenseManager.InitLicense("YOUR-LICENSE-KEY", out errorMsg);
+    if (errorCode != (int)EnumErrorCode.EC_OK && errorCode != (int)EnumErrorCode.EC_LICENSE_WARNING)
     {
         Console.WriteLine("License initialization error: " + errorMsg);
     }
@@ -54,7 +54,7 @@ The standard way to use a concurrent instance license is:
 license_count = YOUR-PURCHASED-LICENSE-COUNT
 LicenseManager.set_max_concurrent_instance_count(license_count)
 error_code, error_msg = LicenseManager.init_license("YOUR-LICENSE-KEY")
-if error_code != EnumErrorCode.EC_OK and error_code != EnumErrorCode.EC_LICENSE_CACHE_USED:
+if error_code != EnumErrorCode.EC_OK and error_code != EnumErrorCode.EC_LICENSE_WARNING:
     print("License initialization error: " + error_msg)
 else:
     cvr_instance = CaptureVisionRouter()
