@@ -58,7 +58,7 @@ defaults:
   - scope:
       path: "barcode-reader/mobile/capabilities"
     values:
-      highlightMenu: "/faq/barcode-reader/mobile/index.html#capabilities"
+      highlightMenu: "/faq/barcode-reader/mobile/index.html#capabilities--requirements"
   - scope:
       path: "barcode-reader/mobile/configuration"
     values:
@@ -70,11 +70,11 @@ defaults:
   - scope:
       path: "barcode-reader/mobile/debug"
     values:
-      highlightMenu: "/faq/barcode-reader/mobile/index.html#debug"
+      highlightMenu: "/faq/barcode-reader/mobile/index.html#debugging"
   - scope:
       path: "barcode-reader/mobile/scan-setting"
     values:
-      highlightMenu: "/faq/barcode-reader/mobile/index.html#scan-setting"
+      highlightMenu: "/faq/barcode-reader/mobile/index.html#scan-settings"
   - scope:
       path: "barcode-reader/mobile/simulator"
     values:
@@ -86,7 +86,7 @@ defaults:
   - scope:
       path: "barcode-reader/web/scan-setting"
     values:
-      highlightMenu: "/faq/barcode-reader/web/index.html#scan-setting"
+      highlightMenu: "/faq/barcode-reader/web/index.html#scan-settings"
   - scope:
       path: "barcode-reader/web/camera"
     values:
