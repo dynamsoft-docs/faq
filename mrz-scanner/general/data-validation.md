@@ -8,11 +8,11 @@ needAutoGenerateSidebar: true
 
 # Does the MRZ Scanner perform any data validation on the decoded results?
 
-No. The Dynamsoft MRZ Scanner performs image capture, enhancement, and MRZ parsing entirely on the client device, but it **does not validate** the decoded fields or their contents. 
+Yes. The Dynamsoft MRZ Scanner performs image capture, enhancement, and MRZ parsing entirely on the client device, and it validates the parsed fields, for example against their check digits. The keys of the fields that fail validation are listed in [`result.data.invalidFields`](https://www.dynamsoft.com/mrz-scanner/docs/web/api/mrz-scanner.html#mrzdata). The result still contains the data, so your application decides how to handle these fields.
 
-If your workflow requires additional validation (such as verifying check digits), your application must implement these checks after obtaining the parsed MRZ data.
+If your workflow requires additional validation, such as business rules or document integrity checks, your application must implement these checks after obtaining the parsed MRZ data.
 
 ---
 
 > 💡 **Note**:  
-> Validation logic (e.g., for check digits or document integrity) should be implemented by your application as needed.
+> Check `invalidFields` before you rely on a value.
