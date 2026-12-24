@@ -18,6 +18,8 @@ There are multiple ways to check the version currently being used -
 
 - If you are including the library via the CDN link, then the version number should be mentioned in that reference link.
 
+If you use a Dynamsoft Capture Vision package, its version number differs from the version number of Dynamsoft Barcode Reader. See [how the two version numbers relate](barcode-reader-and-capture-vision-versions.html).
+
 <div class="sample-code-prefix template2"></div>
    >- Javascript
    >- Objective-C
