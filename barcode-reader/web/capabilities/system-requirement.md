@@ -28,7 +28,7 @@ The latest version of DBR requires the following features to work:
 
   - <a target="_blank" href="https://developer.mozilla.org/en-US/docs/Learn/Server-side/Apache_Configuration_htaccess#media_types_and_character_encodings" title="Apache">Apache</a>
   - <a target="_blank" href="https://docs.microsoft.com/en-us/iis/configuration/system.webserver/staticcontent/mimemap" title="IIS">IIS</a>
-  - <a target="_blank" href="https://www.nginx.com/resources/wiki/start/topics/examples/full/#mime-types" title="NGINX">NGINX</a>
+  - <a target="_blank" href="https://nginx.org/en/docs/http/ngx_http_core_module.html#types" title="NGINX">NGINX</a>
 
 - `WebAssembly`, `Blob`, `URL`/`createObjectURL`, `Web Workers`
 

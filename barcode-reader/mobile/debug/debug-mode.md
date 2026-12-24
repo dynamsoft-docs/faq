@@ -8,7 +8,7 @@ needAutoGenerateSidebar: true
 
 # How to use Debug Mode in Barcode Scanner X?
 
-If you are experiencing app crashes in your own application or you’ve come across some barcode(s) that you can’t read and you have exhausted all of the other troubleshooting methods, Debug Mode of the [BarcodeScannerX](https://www.dynamsoft.com/barcode-reader/sdk-mobile/#appDemo) demo app can help offer one last effort to resolve these issues.
+If you are experiencing app crashes in your own application or you’ve come across some barcode(s) that you can’t read and you have exhausted all of the other troubleshooting methods, Debug Mode of the [BarcodeScannerX](https://www.dynamsoft.com/barcode-reader/sdk-mobile/#mobile-demo) demo app can help offer one last effort to resolve these issues.
 
 This next section will explain how to toggle on debug mode on the demo app, and will then dive into how to collect crash logs and/or image samples.
 
