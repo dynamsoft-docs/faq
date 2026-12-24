@@ -26,6 +26,8 @@ When only a single format is specified, the format selector UI will not appear.
 | Passport (TD3) | "td3_passport" |
 | ID Card (TD1)  | "td1_id"       |
 | ID Card (TD2)  | "td2_id"       |
+| Visa (MRV-A)   | "mrva_visa"    |
+| Visa (MRV-B)   | "mrvb_visa"    |
 
 ---
 
