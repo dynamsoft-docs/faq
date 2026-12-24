@@ -8,8 +8,20 @@ needAutoGenerateSidebar: false
 
 # Can Barcode Reader SDK read PDF files? Do I need to pay for this feature?
 
-Yes — **Dynamsoft Barcode Reader supports reading barcodes from PDF files** in most editions (see the official [Features](https://www.dynamsoft.com/barcode-reader/features/#Decode-Barcodes) page).  
-The **only exceptions** are the **JavaScript edition** and the **Mobile edition**, which currently do **not** support PDF decoding.
+Yes — **Dynamsoft Barcode Reader supports reading barcodes from PDF files** (see the official [Features](https://www.dynamsoft.com/barcode-reader/features/#Decode-Barcodes) page).
+
+- **Server and desktop editions:** read PDF files with a file path, a `FileFetcher`, or a `DirectoryFetcher`.
+- **Mobile edition (Android and iOS):** read PDF files with a `FileFetcher`, with `captureMultiPages()` on Android, or with `captureMultiPagesFromFile` on iOS.
+- **JavaScript edition:** version 11.6.2000 and later read PDF files with [`captureMultiPages()`](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/single-image-processing.html#capturemultipages). Load a WebAssembly build with PDF support first, because the default `auto` setting does not select one:
+
+```javascript
+// Set your license key first.
+Dynamsoft.Core.CoreModule.wasmLoadOptions = { wasmType: "ml-simd-with-pdf" };
+await Dynamsoft.Core.CoreModule.loadWasm();
+const router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+// pdfFile is a Blob, for example from an <input type="file"> element.
+const results = await router.captureMultiPages(pdfFile, "ReadBarcodes_Default");
+```
 
 ### Do I need an extra license to read PDF files?
 No. **Reading from PDF files does not require any additional license**. It is fully included in the standard SDK license.

@@ -64,6 +64,8 @@ type WasmType =
   | "baseline"         // Basic single-threaded variant
   | "ml-simd"          // SIMD-optimized variant
   | "ml-simd-pthread"  // Multi-threaded + SIMD optimized variant
+  | "ml-simd-with-pdf" // SIMD variant with PDF reading (11.6.2000+)
+  | "ml-simd-pthread-with-pdf" // Multi-threaded variant with PDF reading (11.6.2000+)
   | "auto";            // Automatically select based on environment
 ```
 
@@ -79,3 +81,5 @@ type WasmType =
 Due to iOS's strict memory allocation and management limitations, loading `-SIMD-Pthread Wasm` can sometimes lead to “out of memory” errors on older devices or iOS versions.
 
 To ensure stability and compatibility, the SDK does not load `-SIMD-Pthread Wasm` by default on iOS. Instead, it automatically falls back to the most suitable Baseline or SIMD variant depending on the environment.
+
+The SDK also does not load `-SIMD-Pthread Wasm` by default on macOS.

@@ -20,23 +20,15 @@ Please check if the PDF library files are located in the same directory as the D
 
 - `DynamicPdf.dll`
 
-- `DynamicPdfCore.dll`
-  
-- `DynamicImage.dll`
-  
 **For Windows x64:**
 
 - `DynamicPdfx64.dll`
-
-- `DynamicPdfCorex64.dll`
-  
-- `DynamicImagex64.dll`
 
 **For Linux:**
 
 - `libDynamicPdf.so`
 
-- `libDynamicPdfCore.so`
+Older versions of the SDK also need more files, such as `DynamicPdfCore` and `DynamicImage`. The current version does not ship them.
 
 If you still have this issue, please check if all dependencies are installed based on your OS.
 
