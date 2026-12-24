@@ -16,3 +16,4 @@ noTitleIndex: true
 - [Read Inverted Image](read-inverted-image.html)
 - [Remove Duplicates](remove-duplicates.html)
 - [Unable to Scan Aztec Code](unable-to-scan-aztec-code.html)
+- [Barcode Formats of the 1D License](license-barcode-format-discrepancies.html)

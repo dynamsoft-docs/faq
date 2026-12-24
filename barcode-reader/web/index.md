@@ -25,6 +25,7 @@ Welcome! Browse the sections below for answers to common questions, configuratio
 
 ## Capabilities
 
+- [iOS 16 Incompatible](capabilities/ios-16-incompatible.html)
 - [iOS 17 Readability (V8 and 9 only)](capabilities/ios-17-readability.html)
 - [Is HTTPS Required?](capabilities/is-https-required.html)
 - [Pros and Cons of CDN](capabilities/pros-and-cons-of-cdn.html)
@@ -65,6 +66,7 @@ Welcome! Browse the sections below for answers to common questions, configuratio
 - [Read Inverted Image](scan-setting/read-inverted-image.html)
 - [Remove Duplicates](scan-setting/remove-duplicates.html)
 - [Unable to Scan Aztec Code](scan-setting/unable-to-scan-aztec-code.html)
+- [Barcode Formats of the 1D License](scan-setting/license-barcode-format-discrepancies.html)
 
 ## UI Customization
 
