@@ -36,6 +36,8 @@ It's reproducible on Safari, Chrome, Edge, and Firefox — all iOS browsers shar
 
 Upgrade to `dynamsoft-barcode-reader-bundle` **11.6.3200+** or `dynamsoft-capture-vision-bundle` **3.6.3200+**, which include a built-in workaround.
 
+For MRZ Scanner, upgrade `dynamsoft-mrz-scanner` to **4.1.0+**, which uses `dynamsoft-capture-vision-bundle` 3.6.3200.
+
 ### If you can't upgrade yet
 
 Both workarounds below are temporary and version-specific — neither replaces upgrading.
