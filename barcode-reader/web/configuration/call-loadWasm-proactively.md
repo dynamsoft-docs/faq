@@ -8,7 +8,18 @@ needAutoGenerateSidebar: false
 
 # Do we have to call loadWasm proactively?
 
-## Version 10 and above
+## Version 11 and above
+
+Preload the SDK modules to save time on the initial decoding by skipping the module loading at the time of instance creation.
+
+```javascript
+await Dynamsoft.Core.CoreModule.loadWasm();
+if(Dynamsoft.Core.CoreModule.isModuleLoaded()){
+    console.log("The modules are loaded!");
+}
+```
+
+## Version 10
 Preload `BarcodeReader` or other specified module proactively to save time on the initial decoding by skipping the module loading at the time of instance creation.
 
 ```javascript

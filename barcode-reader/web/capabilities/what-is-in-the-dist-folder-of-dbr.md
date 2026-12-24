@@ -43,11 +43,11 @@ Below are the common files you'll find and their purposes.
 | File | Purpose |
 |------|---------|
 | `*.wasm` | Core barcode reading logic compiled to WebAssembly |
-| `*.wasm.js` | JavaScript loader/bootstrap for the `.wasm` file |
+| `dynamsoft-barcode-reader-bundle*.js` | JavaScript loader/bootstrap for the `.wasm` file of the same name |
 | `*.worker.js` | Offloads processing to a background thread |
 
 > [!IMPORTANT]
-> The dbr-bundle dynamically selects the most suitable WebAssembly variant based on the current browser environment, in order to maximize browser performance as much as possible. This means that in most cases, only one set of `*.wasm` + `*.wasm.js` files will actually be used at runtime.
+> The dbr-bundle dynamically selects the most suitable WebAssembly variant based on the current browser environment, in order to maximize browser performance as much as possible. This means that in most cases, only one set of `*.wasm` + `*.js` files will actually be used at runtime.
 > For details about the different WASM variants, please refer to [What Is Adaptive WebAssembly (Wasm) Loading and How Does It Work?](adaptive-wasm-loading.html).
 
 
@@ -60,4 +60,4 @@ These folders collectively compose the runtime environment for a JavaScript-base
 | `models/` | Contains pre-trained machine learning models used for barcode detection and recognition. These models enable the scanner to identify and decode various barcode formats from images and video streams in real-time. |
 | `parser-resources/` | Stores resources required for data parsing and interpretation. |
 | `templates/` | Contains preset CaptureVisionTemplates used for different barcode scanning scenarios. |
-| `ui/` | Preset UI in `.html` files. |
+| `ui/` | Preset UI in `.xml` files, and the license dialog in an `.html` file. |

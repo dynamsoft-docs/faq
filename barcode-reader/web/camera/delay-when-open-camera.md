@@ -13,8 +13,13 @@ needAutoGenerateSidebar: false
 Preload `BarcodeReader` or other specified module proactively to save time on the initial decoding by skipping the module loading at the time of instance creation.
 
 ```javascript
+// Version 11 and above
+await Dynamsoft.Core.CoreModule.loadWasm();
+// Version 10
 await Dynamsoft.Core.CoreModule.loadWasm(["DBR"]);
 ```
+
+Use only the line for your version.
 ### 2. Skip camera inspection
 You can bypass camera selection using [ifSkipCameraInspection](https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/api-reference/camera-control.html#ifskipcamerainspection).
 ```javascript

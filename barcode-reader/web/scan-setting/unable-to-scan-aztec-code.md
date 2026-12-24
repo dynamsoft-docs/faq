@@ -17,9 +17,9 @@ await router.updateSettings("ReadSingleBarcode", settings);
 await router.startCapturing("ReadSingleBarcode");
 ```
 
-## For version 8 and version 9
+## For versions earlier than 8.6
 
-The reason for this is that the JavaScript edition defaults to the `compact engine`, rather than the `full engine`. The compact engine currently only supports `1D`, `QR`, `PDF417`, and `DataMatrix` codes.
+The reason for this is that these versions of the JavaScript edition default to the `compact engine`, rather than the `full engine`. From version 8.6, the full engine is the default. The compact engine currently only supports `1D`, `QR`, `PDF417`, and `DataMatrix` codes.
 
 To switch to the full engine, please call the following before creating the `BarcodeReader/BarcodeScanner` instance:
 

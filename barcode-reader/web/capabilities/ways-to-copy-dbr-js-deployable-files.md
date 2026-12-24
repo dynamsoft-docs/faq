@@ -12,7 +12,10 @@ A copy of DBR JS deployable files can be obtained using any of the methods menti
 
 1. Download the DBR-JS package from the [Dynamsoft website](https://www.dynamsoft.com/barcode-reader/downloads/) or from the [Dynamsoft Customer Portal](https://www.dynamsoft.com/customer/download) (Download Products tab on the left hand side)
 2. Install the library via `npm`
-### Version 10 and above
+### Version 11 and above
+Install the bundle package with `npm install dynamsoft-barcode-reader-bundle` or `yarn add dynamsoft-barcode-reader-bundle`.
+
+### Version 10
 You will need to install the dependencies along with the Barcode Reader SDK:
     dynamsoft-barcode-reader,
     dynamsoft-camera-enhancer

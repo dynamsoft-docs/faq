@@ -11,7 +11,7 @@ needAutoGenerateSidebar: false
 ## Version 10 and above
 The SDK can provide logs via the `Core` module.
 ```javascript
-Dynamsoft.Core.CoreModule.onLog = console.log;
+Dynamsoft.Core.CoreModule.enableLogging();
 ```
 
 ## Version 9
