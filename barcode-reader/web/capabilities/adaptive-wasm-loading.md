@@ -23,8 +23,10 @@ This adaptive loading mechanism ensures the SDK automatically selects the **most
 | **Performance Characteristics** | Simple, limited by single-core performance | Leverages CPU vectorized parallelism to speed up data processing | Combines SIMD vectorization and multi-core acceleration for maximum performance |
 | **Compatibility** | Supported in all Wasm environments | Requires browser support for Wasm SIMD instruction set | Requires browser support for both Wasm SIMD and Wasm threads (cross-origin isolation) |
 | **Minimum Supported Browser Versions** | Chrome 78+<br>Edge 79+<br>Safari 14.5+<br>Firefox 68+ | Chrome 91+<br>Edge 91+<br>Safari 16.4+<br>Firefox 89+ | Chrome 91+<br>Edge 91+<br>Safari 16.4+<br>Firefox 89+ |
-| **Wasm Size** | 5588 KB | 6974 KB | 8225 KB |
-| **Transfer Size** | 2.11 MB | 2.55 MB | 2.81 MB |
+| **Wasm Size** | 5012 KB | 6505 KB | 6585 KB |
+| **Transfer Size** | 2.10 MB | 2.59 MB | 2.61 MB |
+
+The sizes are for version 11.6.6000. The transfer sizes are with gzip compression.
 
 ---
 
