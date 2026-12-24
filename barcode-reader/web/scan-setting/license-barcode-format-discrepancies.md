@@ -61,7 +61,7 @@ To enable scanning for Code 32, Matrix 2 of 5, or Telepen, you must explicitly s
   "barcodeFormatIds": [
     "BF_ONED",
     "BF_CODE_32",
-    "BF_MATRIX_2_OF_5",
+    "BF_MATRIX_25",
     "BF_TELEPEN"
   ]
 }

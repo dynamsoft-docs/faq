@@ -14,7 +14,7 @@ The standard way to use a concurrent instance license is:
     int errorCode = 1;
     char errorMsg[512];
     // Set the license count you purchased
-    SetMaxConcurrentInstanceCount(licenseCount);
+    CLicenseManager::SetMaxConcurrentInstanceCount(licenseCount);
     errorCode = CLicenseManager::InitLicense("YOUR-LICENSE-KEY", errorMsg, 512);
     if (errorCode != EC_OK)
         cout << "License initialization error: " << errorMsg << endl;
@@ -33,7 +33,7 @@ The standard way to use a concurrent instance license is:
     int errorCode = 0;
     string errorMsg;
     errorCode = LicenseManager.InitLicense("YOUR-LICENSE-KEY", out errorMsg);
-    LicenseManager.SetMaxConcurrentInstanceCount(licenseCount)
+    LicenseManager.SetMaxConcurrentInstanceCount(licenseCount);
     if (errorCode != (int)EnumErrorCode.EC_OK && errorCode != (int)EnumErrorCode.EC_LICENSE_CACHE_USED)
     {
         Console.WriteLine("License initialization error: " + errorMsg);
@@ -43,7 +43,7 @@ The standard way to use a concurrent instance license is:
         CaptureVisionRouter cvRouter = new CaptureVisionRouter();
         SimplifiedCaptureVisionSettings settings;
         cvRouter.GetSimplifiedSettings(PresetTemplate.PT_READ_BARCODES, out settings);
-        setting.maxParallelTasks = licenseCount;
+        settings.maxParallelTasks = licenseCount;
         cvRouter.UpdateSettings(PresetTemplate.PT_READ_BARCODES, settings, out errorMsg);
         // add code for further process
         // CapturedResult result = cvRouter.Capture("IMAGE-FILE", PresetTemplate.PT_READ_BARCODES);

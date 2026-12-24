@@ -44,7 +44,7 @@ If you still have this issue, please check if all dependencies are installed bas
 Use `dumpbin` command line tool to check dependency.
 
 ```
-dumpbin/dependents your_ddl_file.ddl
+dumpbin /dependents your_dll_file.dll
 ```
  
  **For Linux:**

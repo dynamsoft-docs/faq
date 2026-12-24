@@ -14,7 +14,7 @@ Preload `BarcodeReader` or other specified module proactively to save time on th
 ```javascript
 await Dynamsoft.Core.CoreModule.loadWasm(["cvr", "dbr"]);
 if(Dynamsoft.Core.CoreModule.isModuleLoaded("cvr")){
-    console.log("cvr module is loaded!").
+    console.log("cvr module is loaded!");
 }
 ```
 

@@ -18,7 +18,7 @@ await Dynamsoft.Core.CoreModule.loadWasm(["DBR"]);
 ### 2. Skip camera inspection
 You can bypass camera selection using [ifSkipCameraInspection](https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/api-reference/camera-control.html#ifskipcamerainspection).
 ```javascript
-	cameraEnhancer.ifSkipCameraInspection
+	cameraEnhancer.ifSkipCameraInspection = true;
 ```
 
 ### 3. Pre-open camera in advance

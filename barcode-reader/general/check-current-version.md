@@ -60,5 +60,5 @@ const char* version = CBarcodeReaderModule::GetVersion();
 ```
 >
 ```csharp
-string version = CBarcodeReaderModule.GetVersion();
+string version = BarcodeReaderModule.GetVersion();
 ```

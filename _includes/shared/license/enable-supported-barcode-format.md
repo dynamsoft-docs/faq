@@ -37,7 +37,7 @@ await router.startCapturing("ReadSingleBarcode");
 >
 ```objc
 DSBarcodeScannerConfig *config = [[DSBarcodeScannerConfig alloc] init];
-config.barcodeFormats = DSBarcodeFormatQRCode | DSBarcodeFormatOned;
+config.barcodeFormats = DSBarcodeFormatQRCode | DSBarcodeFormatOneD;
 // View the complete list of supported barcode formats and their corresponding IDs here
 // https://www.dynamsoft.com/barcode-reader/docs/mobile/programming/objectivec-swift/api-reference/enum/barcode-format.html
 ```
@@ -66,7 +66,7 @@ try {
 >
 ```python
 cvr_instance = CaptureVisionRouter()
-# Obtain current runtime settings of `CCaptureVisionRouter` instance.
+# Obtain current runtime settings of `CaptureVisionRouter` instance.
 err_code, err_str, settings = cvr_instance.get_simplified_settings(EnumPresetTemplate.PT_READ_BARCODES.value)
 # Specify the barcode formats by enumeration values.
 # Use "|" to enable multiple barcode formats at one time.
@@ -97,7 +97,7 @@ using (CaptureVisionRouter cvr = new CaptureVisionRouter())
 {
    SimplifiedCaptureVisionSettings settings;
    string errorMsg;
-   // Obtain current runtime settings of `CCaptureVisionRouter` instance.
+   // Obtain current runtime settings of `CaptureVisionRouter` instance.
    cvr.GetSimplifiedSettings(PresetTemplate.PT_READ_BARCODES, out settings);
    // Specify the barcode formats by enumeration values.
    // Use "|" to enable multiple barcode formats at one time.

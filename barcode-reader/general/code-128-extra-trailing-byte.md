@@ -33,6 +33,6 @@ Set `IncludeTrailingCheckDigit` to `0` in the `BarcodeFormatSpecification` for C
       "IncludeTrailingCheckDigit": 0
     }
   ],
-  #...Other Settings
+  //...Other Settings
 }
 ```

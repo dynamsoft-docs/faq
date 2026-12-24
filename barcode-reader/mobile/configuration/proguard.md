@@ -16,7 +16,7 @@ Generally, you don't have to add any configurations when shrinking your code bec
 
 ```bash
 -keep class com.dynamsoft.dbr.** { *; }
-# Uncomment the following line when your project use Dynamsoft Camera Enhancer as well. 
+# Uncomment the following line when your project uses Dynamsoft Camera Enhancer as well. 
 #-keep class com.dynamsoft.dce.** { *; }
 -keepclasseswithmembernames class * {
     native <methods>;
