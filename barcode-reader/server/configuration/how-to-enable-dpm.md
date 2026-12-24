@@ -13,7 +13,7 @@ To enable DPM, assign the `DPMCRM_GENERAL` enumeration to the `DPMCodeReadingMod
 You can use [OutputSettingsToFile](https://www.dynamsoft.com/capture-vision/docs/server/programming/cplusplus/api-reference/capture-vision-router/settings.html?product=dbr&repoType=server#outputsettingstofile) to save the current runtime settings into a JSON file:
 
 ```cpp
-int OutputSettingsToFile(const char* templateName, const char* filePath)
+int OutputSettingsToFile(const char* templateName, const char* filePath, bool includeDefaultValues = false)
 ```
 
 Here is a JSON snippet for enabling DPM; update it in your output template:

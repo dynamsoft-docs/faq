@@ -14,7 +14,8 @@ Yes, the JavaScript SDK supports reading from a file in local memory.
 ```javascript
 let router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 // Use the router to perform a job.
-let results = await router.capture("blob:https://demo.dynamsoft.com/afb84bd2-e8cb-4b96-92b6-36dc89783692", "ReadSingleBarcode");
+// imageFile is a Blob, for example from an <input type="file"> element. An image URL works too.
+let results = await router.capture(imageFile, "ReadSingleBarcode");
 // ...
 // Release the resources after the job is finished.
 router.dispose();

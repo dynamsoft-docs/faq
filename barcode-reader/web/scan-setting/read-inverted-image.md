@@ -21,6 +21,7 @@ await router.updateSettings("ReadSingleBarcode", settings);
 Typically, normal barcode images include a dark barcode on a light background. An inverted image in this case would have a light barcode on a dark background instead. In order to read those types of barcodes, the `grayscaleTransformationModes` array of `furtherModes` must prioritize `GTM_INVERTED` like shown in the below example.
 
 ```javascript
+let settings = await scanner.getRuntimeSettings();
 settings.furtherModes.grayscaleTransformationModes[0] =
   Dynamsoft.DBR.EnumGrayscaleTransformationMode.GTM_INVERTED;
 await scanner.updateRuntimeSettings(settings);

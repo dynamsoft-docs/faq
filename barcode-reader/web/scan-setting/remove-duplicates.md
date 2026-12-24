@@ -16,25 +16,25 @@ With version 10 and above of the DBR SDK, the `enableResultDeduplication` is set
 
 ```javascript
 // Filter out unchecked and duplicate results.
-const filter = new MultiFrameResultCrossFilter();
+const filter = new Dynamsoft.Utility.MultiFrameResultCrossFilter();
 // Filter out unchecked barcodes 
 filter.enableResultCrossVerification(
-    EnumCapturedResultItemType.CRIT_BARCODE,
+    Dynamsoft.Core.EnumCapturedResultItemType.CRIT_BARCODE,
     true
 );  
 // Filter out duplicate barcodes within 3 seconds by default.
 filter.enableResultDeduplication(
-    EnumCapturedResultItemType.CRIT_BARCODE,
+    Dynamsoft.Core.EnumCapturedResultItemType.CRIT_BARCODE,
     true
 ); 
 // Filter out duplicate barcodes within 5 seconds.
 filter.setDuplicateForgetTime(
-    EnumCapturedResultItemType.CRIT_BARCODE,
+    Dynamsoft.Core.EnumCapturedResultItemType.CRIT_BARCODE,
     5000
 );
 await router.addResultFilter(filter);
 ```
-**_NOTE:_** - setDuplicateForgetTime can be set up to 10 seconds.
+**_NOTE:_** - setDuplicateForgetTime can be set up to 180 seconds (180000 ms). Larger values are reduced to this limit.
 
 ### 2. Limit Barcode Formats: 
 If you're specifically scanning a particular barcode format, consider limiting the barcode format options to prevent other formats from being decoded and counted unnecessarily.
@@ -50,7 +50,7 @@ settings.barcodeSettings.barcodeFormatIds =
 await router.updateSettings("ReadSingleBarcode", settings);
 ```
 
-- to set the barcode format using the template check out the [template section](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/api-reference/enum-barcode-format.html?lang=js)
+- set the [`BarcodeFormatIds`](https://www.dynamsoft.com/capture-vision/docs/core/parameters/reference/barcode-reader-task-settings/barcode-format-ids.html) parameter in a template
 
 Implementing these steps can help streamline your barcode scanning process, reduce unnecessary scans, and optimize resource usage effectively.
 

@@ -13,9 +13,10 @@ needAutoGenerateSidebar: false
 let startScanBtn = document.getElementById("StartScanning"); // double check the ID of the button
 
 startScanBtn.addEventListener("click", async function () {
-  router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
+  const router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
   let view = await Dynamsoft.DCE.CameraView.createInstance();
-  cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(view);
+  const cameraEnhancer = await Dynamsoft.DCE.CameraEnhancer.createInstance(view);
+  document.body.append(view.getUIElement()); // show the camera view
   router.setInput(cameraEnhancer);
   const resultReceiver = new Dynamsoft.CVR.CapturedResultReceiver();
   resultReceiver.onCapturedResultReceived = (result) => {

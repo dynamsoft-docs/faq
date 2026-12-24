@@ -57,14 +57,11 @@ These extra formats are not technically included in `BF_ONED`, which may cause c
 To enable scanning for Code 32, Matrix 2 of 5, or Telepen, you must explicitly specify these formats in your code configuration:
 
 ```javascript
-{
-  "barcodeFormatIds": [
-    "BF_ONED",
-    "BF_CODE_32",
-    "BF_MATRIX_25",
-    "BF_TELEPEN"
-  ]
-}
+const formats = Dynamsoft.DBR.EnumBarcodeFormat;
+let settings = await router.getSimplifiedSettings("ReadSingleBarcode");
+settings.barcodeSettings.barcodeFormatIds =
+  formats.BF_ONED | formats.BF_CODE_32 | formats.BF_MATRIX_25 | formats.BF_TELEPEN;
+await router.updateSettings("ReadSingleBarcode", settings);
 ```
 
 ## Future Improvements
