@@ -8,27 +8,26 @@ needAutoGenerateSidebar: true
 
 # Can users edit the parsed MRZ results?
 
-Yes. The [`MRZResultViewConfig`](https://www.dynamsoft.com/mrz-scanner/docs/web/api/mrz-scanner.html#mrzresultviewconfig) interface includes an `allowResultEditing` property (default: `false`) that enables editing of the parsed MRZ fields. When set to `true`, the result view will display the MRZ data in an editable format, allowing users to correct any errors before proceeding.
+Yes, but in your own UI. Since v4.0.0, the MRZ Scanner does not include a result view, so the `resultViewConfig` option and its `allowResultEditing` property [no longer exist](https://www.dynamsoft.com/mrz-scanner/docs/web/guides/mrz-scanner-upgrade-guide.html#the-built-in-result-view-is-gone). [`launch()`](https://www.dynamsoft.com/mrz-scanner/docs/web/api/mrz-scanner.html#launch) resolves with an [`MRZResult`](https://www.dynamsoft.com/mrz-scanner/docs/web/api/mrz-scanner.html#mrzresult). Your application shows the parsed fields and lets users correct them.
 
-For example, to allow result editing:
+For example, to fill editable inputs with the result:
 
 ```js
 const mrzScanner = new Dynamsoft.MRZScanner({
-    license: "YOUR_LICENSE_KEY",
-    resultViewConfig: {
-        allowResultEditing: true, // default: false
-        showOriginalImage: true, // default: true
-    }
+    license: "YOUR_LICENSE_KEY"
 });
-````
 
----
-
-| **Feature**       | **Property**         | **Default** |
-| ----------------- | -------------------- | ----------- |
-| Allow result edit | `allowResultEditing` | `false`     |
+(async () => {
+    const result = await mrzScanner.launch();
+    if (result.data) {
+        // #first-name and #document-number are inputs on your page
+        document.querySelector("#first-name").value = result.data.firstName;
+        document.querySelector("#document-number").value = result.data.documentNumber;
+    }
+})();
+```
 
 ---
 
 > 💡 **Note**:
-> You may choose to allow the user to edit the result fields after cross-checking them with the info present on the document itself by displaying the original document with `showOriginalImage: true`.
+> To let users compare the fields with the document, show the image from `result.getDocumentImage(Dynamsoft.EnumDocumentSide.MRZ)` next to the inputs.
