@@ -1,4 +1,4 @@
-The standard way to use concurrent instance license is:
+The standard way to use a concurrent instance license is:
 
 * Call method `SetMaxConcurrentInstanceCount` to set the license count you purchased.
 * Update the parameter `MaxParallelTasks` to align with the purchased quantity.

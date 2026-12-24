@@ -12,13 +12,13 @@ noTitleIndex: true
 
 ## Failed to install
 
-You might get "Could not find a part of the path 'C:\Users\admin\.nuget\packages\dynamsoft.imageprocessing.ios\2.2.300\lib\net7.0-ios16.1\Dynamsoft.ImageProcessing.iOS.resources\DynamsoftImageProcessing.xcframework\ios-arm64\dSYMs\DynamsoftImageProcessing.framework.dSYM\Contents\Resources\DWARF\DynamsoftImageProcessing'" error when installing the package on a **Windows** PC. That's because the Windows system have a limitation of 260 characters in the path. There are 2 ways to solve this:
+You might get "Could not find a part of the path 'C:\Users\admin\.nuget\packages\dynamsoft.imageprocessing.ios\2.2.300\lib\net7.0-ios16.1\Dynamsoft.ImageProcessing.iOS.resources\DynamsoftImageProcessing.xcframework\ios-arm64\dSYMs\DynamsoftImageProcessing.framework.dSYM\Contents\Resources\DWARF\DynamsoftImageProcessing'" error when installing the package on a **Windows** PC. That's because the Windows system has a limitation of 260 characters in the path. There are 2 ways to solve this:
 
 ### Exclude the iOS platform from the project
 
 The long path belongs to the iOS xcframework of the package. If you only want to run Android on Windows, you can use this solution.
 
-Remove iOS platform from you project via the project file.
+Remove the iOS platform from your project via the project file.
 
 ```xml
 <PropertyGroup>

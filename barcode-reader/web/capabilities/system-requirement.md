@@ -14,7 +14,7 @@ The latest version of DBR requires the following features to work:
 
   When deploying your application / website for production, make sure to serve it via a secure HTTPS connection. This is required for two reasons
 
-  - Access to the camera video stream is only granted in a security context. Most browsers impose this restriction.
+  - Access to the camera video stream is only granted in a secure context. Most browsers impose this restriction.
 
     > Some browsers like Chrome may grant the access for `http://127.0.0.1` and `http://localhost` or even for pages opened directly from the local disk (`file:///...`). This can be helpful for temporary development and test.
 
@@ -51,6 +51,6 @@ The following table is a list of supported browsers based on the above requireme
 |     Edge     |       v79+       |
 |    Safari    |      v14.5+      |
 
-<sup>1</sup> devices running iOS needs to be on iOS 14.3+ for camera video streaming to work in Chrome, Firefox or other Apps using webviews.
+<sup>1</sup> devices running iOS need to be on iOS 14.3+ for camera video streaming to work in Chrome, Firefox or other Apps using webviews.
 
 Apart from the browsers, the operating systems may impose some limitations of their own that could restrict the use of the SDK. Browser compatibility ultimately depends on whether the browser on that particular operating system supports the features listed above.

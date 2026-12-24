@@ -10,8 +10,8 @@ needAutoGenerateSidebar: false
 
 This guide explains how to protect your software product key by properly managing or changing its domain binding. Domain binding ties a product key to a specific domain, helping prevent unauthorized use or piracy. Please follow the below steps -
   1. You will first need to log into the [customer portal](https://www.dynamsoft.com/customer/index).
-  2. After login, please navigate go to [projects link](https://www.dynamsoft.com/lts/index.html#/handshakeCodes)
-  3. Find the project that you want to change the domain binding.
+  2. After login, please navigate to [projects link](https://www.dynamsoft.com/lts/index.html#/handshakeCodes)
+  3. Find the project for which you want to change the domain binding.
   4. Click on the "Configure" button.
   5. Scroll down and find "Optional Settings" -> edit "Bind Website Domain" field to change your domain binding.
   <img src="{{site.dbr_web_assets}}domain-binding.jpg" alt="domain_binding" />

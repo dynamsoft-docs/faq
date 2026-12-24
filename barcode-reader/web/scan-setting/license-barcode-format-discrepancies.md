@@ -25,7 +25,7 @@ For licensing purposes, the `BF_ONED` value includes the following barcode forma
 | Code 93            | `BF_CODE_93`          |
 | EAN-13             | `BF_EAN_13`           |
 | EAN-8              | `BF_EAN_8`            |
-| Industrial 2 of 5  | `INDUSTRIAL_25`       |
+| Industrial 2 of 5  | `BF_INDUSTRIAL_25`    |
 | Interleaved 2 of 5 | `BF_ITF`              |
 | UPC-A              | `BF_UPC_A`            |
 | UPC-E              | `BF_UPC_E`            |

@@ -16,7 +16,7 @@ You can use [OutputSettingsToFile](https://www.dynamsoft.com/capture-vision/docs
 int OutputSettingsToFile(const char* templateName, const char* filePath)
 ```
 
-Here is a JSON snippet for enabling DPM, update it in your output template:
+Here is a JSON snippet for enabling DPM; update it in your output template:
 
 ```json
     "BarcodeReaderTaskSettingOptions" :

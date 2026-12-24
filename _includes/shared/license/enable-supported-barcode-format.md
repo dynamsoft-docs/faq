@@ -12,7 +12,7 @@ Explicitly enable **only the barcode formats covered by your license** in your c
 Confirm which barcode formats your license supports (e.g., QR Code + 1D barcodes).
 
 #### Step 2. Configure Barcode Formats
-Update your code to explicitly enable **only the licensed formats**. Here are examples for enabling **Multiple Formats**(Use bitwise OR (|) to combine formats):
+Update your code to explicitly enable **only the licensed formats**. Here are examples for enabling **Multiple Formats** (Use bitwise OR (|) to combine formats):
 
 <div class="sample-code-prefix template2"></div>
    >- Javascript

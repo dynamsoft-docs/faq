@@ -10,7 +10,7 @@ needAutoGenerateSidebar: true
 
 If the barcode is not recognized by Dynamsoft Barcode Reader, please do not hesitate to contact <a href="https://www.dynamsoft.com/contact/?ver=latest" target="_blank">Dynamsoft support team</a>.
 
-Alternatively, here is the general troubleshooting steps:
+Alternatively, here are the general troubleshooting steps:
 
 1. Please ensure the lighting is not very bright or very dim.
 2. Please ensure the aiming barcode format has been checked on.(Any Codes -> settings -> Barcode Format -> check the barcode formats)

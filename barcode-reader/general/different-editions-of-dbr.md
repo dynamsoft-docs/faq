@@ -17,4 +17,4 @@ The edition of the SDK depends on the application environment/type, which is one
 - webapp (server-side): Windows/Linux edition
 - webapp (client-side): JavaScript edition
 
-> Note - It is important to note the difference the Windows/Linux edition and the JavaScript edition when it comes to web applications. The Windows/Linux edition can only operate on the server-side, so it cannot offer live video decoding, while the JavaScript edition can since it is client-side.
+> Note - It is important to note the difference between the Windows/Linux edition and the JavaScript edition when it comes to web applications. The Windows/Linux edition can only operate on the server-side, so it cannot offer live video decoding, while the JavaScript edition can since it is client-side.
