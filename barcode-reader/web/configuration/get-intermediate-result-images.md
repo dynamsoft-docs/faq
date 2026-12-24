@@ -9,7 +9,7 @@ needAutoGenerateSidebar: false
 # How to get intermediate result images?
 
 ## Version 10 and above
-The intermediate results can be retrieved using the [IntermediateResultManager](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/intermediate-result-manager.html?product=dbr&lang=javascript#intermediateresultmanager)
+The intermediate results can be retrieved using the [IntermediateResultManager](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/intermediate-result-manager.html?product=dbr&lang=javascript#intermediateresultmanager).
 
 
 ## Version 9

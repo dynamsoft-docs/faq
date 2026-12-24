@@ -29,5 +29,5 @@ To remove these warnings and restore full functionality, initialize the SDK with
 - A **purchased license**, or
 - A **30-day trial license**
 
-Once a valid license is applied, the temporary license warnings will no longer appear. You can refer [here](https://www.dynamsoft.com/barcode-reader/downloads/#javascript) to apply for a 30 day trial license. 
+Once a valid license is applied, the temporary license warnings will no longer appear. You can refer [here](https://www.dynamsoft.com/barcode-reader/downloads/#javascript) to apply for a 30-day trial license. 
 

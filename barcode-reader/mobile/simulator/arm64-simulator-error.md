@@ -49,7 +49,7 @@ If the error message persists, please make one of the following changes:
     ```
     OR
     ```ruby
-    podspec:
+    # In the podspec:
     s.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64' }
     s.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'arm64' }
     ```

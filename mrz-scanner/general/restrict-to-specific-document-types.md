@@ -13,7 +13,7 @@ You can restrict the Dynamsoft MRZ Scanner to only scan specific document types 
 ```js
 const mrzScanner = new Dynamsoft.MRZScanner({
     license: "YOUR_LICENSE_KEY",
-    mrzFormatType: ["passport", "td1"]
+    mrzFormatType: ["td3_passport", "td1_id"]
 });
 ````
 
@@ -21,11 +21,11 @@ When only a single format is specified, the format selector UI will not appear.
 
 ---
 
-| **Format**     | **Value**  |
-| -------------- | ---------- |
-| Passport (TD3) | "passport" |
-| ID Card (TD1)  | "td1"      |
-| ID Card (TD2)  | "td2"      |
+| **Format**     | **Value**      |
+| -------------- | -------------- |
+| Passport (TD3) | "td3_passport" |
+| ID Card (TD1)  | "td1_id"       |
+| ID Card (TD2)  | "td2_id"       |
 
 ---
 

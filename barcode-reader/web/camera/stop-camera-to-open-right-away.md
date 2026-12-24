@@ -27,7 +27,7 @@ startScanBtn.addEventListener("click", async function () {
 })
 ```
 
-## version 9
+## Version 9
 
 Instead of creating the `BarcodeScanner` instance on page load, trigger the creation on the click of the `Start Scanning` button instead, as shown in the sample code below -
 

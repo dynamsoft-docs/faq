@@ -10,7 +10,7 @@ needAutoGenerateSidebar: false
 
 ## What is adaptive Wasm loading?
 
-Dynamsoft Barcode Reader (JavaScript) includes **three optimized WebAssembly (Wasm) variants** — *-Baseline*, *-Pthread*, and *-SIMD-Pthread* — which can be **dynamically loaded based on the runtime environment**.  
+Dynamsoft Barcode Reader (JavaScript) includes **three optimized WebAssembly (Wasm) variants** — *-Baseline*, *-SIMD*, and *-SIMD-Pthread* — which can be **dynamically loaded based on the runtime environment**.  
 This adaptive loading mechanism ensures the SDK automatically selects the **most compatible and highest-performing** Wasm module available in each browser, further improving performance in modern environments.
 
 ---
@@ -59,7 +59,7 @@ Dynamsoft.Core.CoreModule.wasmLoadOptions = {
 
 ### Supported Wasm Types
 
-```javascript
+```typescript
 type WasmType =
   | "baseline"         // Basic single-threaded variant
   | "ml-simd"          // SIMD-optimized variant

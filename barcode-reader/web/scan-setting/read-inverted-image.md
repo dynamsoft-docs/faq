@@ -9,7 +9,7 @@ needAutoGenerateSidebar: false
 # How to read an inverted barcode?
 
 ## Version 10 and above
-This can be achieved by setting the value of the `grayscaleTransformationModes` array of `furtherModes` to use `GTM_INVERTED`. 
+This can be achieved by setting a value in the `grayscaleTransformationModes` array of `barcodeSettings` to `GTM_INVERTED`. 
 
 ```javascript
 let settings = await router.getSimplifiedSettings("ReadSingleBarcode");

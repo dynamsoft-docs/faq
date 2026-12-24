@@ -14,7 +14,7 @@ The **only exceptions** are the **JavaScript edition** and the **Mobile edition*
 ### Do I need an extra license to read PDF files?
 No. **Reading from PDF files does not require any additional license**. It is fully included in the standard SDK license.
 
-### How to scan specific pages of a pdf file?
+### How to scan specific pages of a PDF file?
 When processing PDF files, you can use the **[`set_pages()`](https://www.dynamsoft.com/capture-vision/docs/server/programming/python/api-reference/utility/directory-fetcher.html?product=dbr&lang=python#set_pages)** method to specify which pages should be scanned.  
 This helps improve performance by avoiding unnecessary page processing.
 
@@ -22,10 +22,10 @@ This helps improve performance by avoiding unnecessary page processing.
 
 ```python
 # Example DirectoryFetcher: process only page 1 and page 3
-# (page index follows the SDK's page numbering rules)
+# (page indexes are 0-based)
 fetcher = DirectoryFetcher()
 fetcher.set_directory("PATH_TO_YOUR_FOLDER")
-fetcher.set_pages([1, 3])
+fetcher.set_pages([0, 2])
 
 cvr.set_input(fetcher)
 ```
@@ -34,10 +34,10 @@ cvr.set_input(fetcher)
 
 ```python
 # Example FileFetcher: process only page 1 and page 3
-# (page index follows the SDK's page numbering rules)
+# (page indexes are 0-based)
 fetcher = FileFetcher()
 fetcher.set_file("PATH_TO_YOUR_PDF")
-fetcher.set_pages([1, 3])
+fetcher.set_pages([0, 2])
 
 cvr.set_input(fetcher)
 ```

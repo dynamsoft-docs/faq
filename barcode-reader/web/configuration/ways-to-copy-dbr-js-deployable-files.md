@@ -10,7 +10,7 @@ needAutoGenerateSidebar: false
 
 You can obtain a copy of the DBR JS deployable files using one of the following methods:
 
-## 1. Download the DBR-JS package from website
+## 1. Download the DBR-JS package from the website
 
  Visit the [Dynamsoft website](https://www.dynamsoft.com/barcode-reader/downloads/) or the [Dynamsoft Customer Portal](https://www.dynamsoft.com/customer/download) (select the "Download Center" menu on the left-hand side).
 

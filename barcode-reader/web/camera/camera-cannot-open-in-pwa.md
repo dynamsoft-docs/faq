@@ -24,7 +24,7 @@ This issue is due to **limited PWA support on iOS**. Specifically:
 
 To resolve the issue:
 
-1. **Clear Safari cache(iOS 18+)**:
+1. **Clear Safari cache (iOS 18+)**:
    - Go to **Settings > Apps > Safari > Clear History and Website Data**.
 
 2. **Reboot the device**:

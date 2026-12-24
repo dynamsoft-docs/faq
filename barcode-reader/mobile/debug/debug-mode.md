@@ -34,7 +34,7 @@ If you are encountering an app crash caused by Dynamsoft Barcode Reader or Dynam
 
 2. After Crash Logger is toggled on, please go ahead and scan codes until you reproduce the crash issue.
 
-3. After the app crashes, re-open BarcodeScannerX app and go to Advanced Scan -> settings. Tap the "Share" button to share the log files with the [Dynamsoft support team](https://www.dynamsoft.com/contact/?ver=latest).
+3. After the app crashes, re-open the BarcodeScannerX app and go to Advanced Scan -> settings. Tap the "Share" button to share the log files with the [Dynamsoft support team](https://www.dynamsoft.com/contact/?ver=latest).
 
     <img src="{{site.dbr_mobile_assets}}crash_share.jpg" alt="Crash share"  width="50%" height="50%">
 
@@ -46,7 +46,7 @@ If you are having trouble reading barcodes, you should use the Image Cropper to 
 
     <img src="{{site.dbr_mobile_assets}}image_cropper_toggle.jpg" alt="Image crop toggle on"  width="50%" height="50%">
 
-2. After Image Cropper is toggled on, an image crop icon will show up at the bottom left of Advanced Scan
+2. After Image Cropper is toggled on, an image crop icon will show up at the bottom left of Advanced Scan.
 
     <img src="{{site.dbr_mobile_assets}}crop.jpg" alt="crop"  width="50%" height="50%">
 

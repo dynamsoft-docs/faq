@@ -33,7 +33,7 @@ Welcome to the FAQ for Dynamsoft Barcode Reader on mobile platforms. Browse the 
 ## Cross-Platform
 
 - [MAUI - Common Environment Issues](cross-platform/common-environment-issues.html)
-- [Cordova(Deprecated) - Signature Error](cross-platform/cordova-signature-error.html)
+- [Cordova (Deprecated) - Signature Error](cross-platform/cordova-signature-error.html)
 
 ## Simulator
 

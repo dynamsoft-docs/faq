@@ -19,7 +19,7 @@ let results = await router.capture("blob:https://demo.dynamsoft.com/afb84bd2-e8c
 // Release the resources after the job is finished.
 router.dispose();
 ```
-> [this article](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/samples-demos/index.html) shows more details.
+> [This article](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/samples-demos/index.html) shows more details.
 
 ## Version 9.x
 ```javascript

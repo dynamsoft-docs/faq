@@ -1,8 +1,8 @@
 ---
 layout: default-layout
-title: what are the general troubleshooting steps if I fail to scan barcodes from camera? - Dynamsoft Barcode Reader Web FAQs
+title: What are the general troubleshooting steps if I fail to scan barcodes from camera? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, Troubleshooting / User Cases, general troubleshooting, decode fails
-description: what are the general troubleshooting steps if I fail to scan barcodes from camera?
+description: What are the general troubleshooting steps if I fail to scan barcodes from camera?
 needAutoGenerateSidebar: false
 ---
 
@@ -14,7 +14,7 @@ Generally, with some setting changes via our APIs, Dynamsoft Barcode Reader Java
 
 
 ## Step 1 - try different scan settings with our standard online demo
-1. The first thing is to try the [JavaScript online demo](https://demo.dynamsoft.com/barcode-reader-js/). If the barcode is not being picked up under normal settings, let's try out some different settings in the demo. By default, the demo runs on the Best Speed mode, which you can see under the "Scan Settings" on the left-hand side. To potentially improve the performance, we recommend trying out the other available mode in the demo: Read rate first. This  will prioritize read rate over speed, while Speed first will prioritize speed over accuracy or read rate. 
+1. The first thing is to try the [JavaScript online demo](https://demo.dynamsoft.com/barcode-reader-js/). If the barcode is not being picked up under normal settings, let's try out some different settings in the demo. By default, the demo runs on the Best Speed mode, which you can see under the "Scan Settings" on the left-hand side. To potentially improve the performance, we recommend trying out the other available mode in the demo: Read rate first. This will prioritize read rate over speed, while Speed first will prioritize speed over accuracy or read rate. 
 
       <img src="{{site.dbr_web_assets}}read-rate.png" alt="Best coverage"  width="50%" height="50%">
 
