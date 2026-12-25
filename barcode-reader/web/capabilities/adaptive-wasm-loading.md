@@ -19,7 +19,7 @@ This adaptive loading mechanism ensures the SDK automatically selects the **most
 
 | Feature | Baseline Wasm | SIMD Wasm | SIMD + Pthread Wasm |
 | -------- | -------------- | ---------- | -------------------- |
-| **Parallelism** | Single-threaded | Single Instruction Multiple Data (CPU vector instruction set) | Multi-threaded(via Web Workers + SharedArrayBuffer) + SIMD |
+| **Parallelism** | Single-threaded | Single Instruction Multiple Data (CPU vector instruction set) | Multi-threaded (via Web Workers + SharedArrayBuffer) + SIMD |
 | **Performance Characteristics** | Simple, limited by single-core performance | Leverages CPU vectorized parallelism to speed up data processing | Combines SIMD vectorization and multi-core acceleration for maximum performance |
 | **Compatibility** | Supported in all Wasm environments | Requires browser support for Wasm SIMD instruction set | Requires browser support for both Wasm SIMD and Wasm threads (cross-origin isolation) |
 | **Minimum Supported Browser Versions** | Chrome 78+<br>Edge 79+<br>Safari 14.5+<br>Firefox 68+ | Chrome 91+<br>Edge 91+<br>Safari 16.4+<br>Firefox 89+ | Chrome 91+<br>Edge 91+<br>Safari 16.4+<br>Firefox 89+ |
@@ -44,7 +44,7 @@ Then, ensure that all SDK resources are **served under the same origin**.
 Once correctly configured, the SDK will automatically detect the environment and load the `-SIMD-Pthread Wasm` to leverage multi-core acceleration.
 
 >[!TIP]
->You can verify whether your site is correctly isolated by checking the browser console for cross-origin isolation status or by calling window.crossOriginIsolated in DevTools.
+>You can verify whether your site is correctly isolated by checking the browser console for cross-origin isolation status or by reading `window.crossOriginIsolated` in DevTools.
 
 ## How to manually specify which Wasm variant to load?
 
@@ -76,7 +76,9 @@ type WasmType =
 >
 >When using "ml-simd-pthread", ensure that cross-origin isolation is properly configured as described in [How to enable `-SIMD-Pthread Wasm` for accelerated deep learning computation](#how-to-enable--simd-pthread-wasm-for-accelerated-deep-learning-computation).
 >
->If the specified Wasm variant is not supported in the current browser, the SDK will gracefully fall back to a compatible variant.
+>If you specify a multi-threaded variant and the page is not cross-origin isolated, the SDK loads "ml-simd" instead. This variant does not read PDF files.
+>
+>If the browser does not support SIMD, only "auto" and "baseline" work. With the other values, the SDK still tries to load a SIMD variant.
 
 ## Why isn't -SIMD-Pthread Wasm enabled by default on iOS?
 
