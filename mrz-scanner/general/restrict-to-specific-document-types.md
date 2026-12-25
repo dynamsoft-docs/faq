@@ -17,7 +17,7 @@ const mrzScanner = new Dynamsoft.MRZScanner({
 });
 ````
 
-When only a single format is specified, the format selector UI will not appear.
+The format selector is hidden by default. If you set `scannerViewConfig.showFormatSelector` to `true`, it shows a button for each category (passport, ID, visa) that `mrzFormatType` enables. If more than one category is enabled, it also shows a button for all of them. If all the enabled formats belong to one category, leave `showFormatSelector` at `false`.
 
 ---
 
@@ -32,5 +32,5 @@ When only a single format is specified, the format selector UI will not appear.
 ---
 
 > 💡 **Note**:
-> Limiting the format enhances user experience and accuracy by hiding the format selector UI when only one format is allowed.
+> Limiting the formats to the documents that you expect enhances user experience and accuracy.
 
