@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Reduce the Size - Dynamsoft Barcode Reader Mobile FAQs
-keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, Android, battery, consumption
+keywords: Dynamsoft Barcode Reader, FAQ, Mobile, tech basic, Android, app size, App Bundle, APK splits
 description: Can I reduce the size of the final Android app? - DBR Android FAQs.
 needAutoGenerateSidebar: true
 ---

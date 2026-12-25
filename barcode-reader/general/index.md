@@ -2,7 +2,7 @@
 layout: default-layout
 title: General FAQ
 keywords: faq, general, dbr, dynamsoft, barcode reader
-description: Dynamsoft Capture Vision FAQ - General
+description: Dynamsoft Barcode Reader FAQ - General
 needAutoGenerateSidebar: false
 noTitleIndex: true
 ---

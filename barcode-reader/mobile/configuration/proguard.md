@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Proguard Instructions - Dynamsoft Barcode Reader Mobile FAQs
-description: This page shows how to configure proguard-rules file of your project. - DBR Android FAQs.
+description: This page shows how to configure the proguard-rules file of your project. - DBR Android FAQs.
 keywords: Proguard, android
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
