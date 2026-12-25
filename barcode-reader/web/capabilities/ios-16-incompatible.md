@@ -26,7 +26,7 @@ There are three solutions to the issue:
 
 ### Option 1: Upgrade to the latest version (Recommended Option)
 
-If it is convenient, we recommend that you upgrade to the latest version to avoid the issue. Please refer to the [upgrade guide](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/user-guide/index.html).
+If it is convenient, we recommend that you upgrade to the latest version to avoid the issue. Please refer to the [upgrade guide](https://www.dynamsoft.com/barcode-reader/docs/web/programming/javascript/migrate-from-9x/index.html).
 
 However, if you are not able to upgrade to the latest version, please refer to the two options below.
 
