@@ -2,7 +2,7 @@
 layout: default-layout
 title: MRZ Scanner FAQ - Formats, Licensing, Usage & Integration
 keywords: faq, mrz, mrz scanner, dynamsoft, license, general
-description: Index page for the MRZ Scanner FAQ site with large navigation buttons.
+description: Answers to common questions about the Dynamsoft MRZ Scanner, such as formats, licensing, usage, and integration.
 needAutoGenerateSidebar: true
 noTitleIndex: true
 ---

@@ -14,13 +14,13 @@ When using Dynamsoft Barcode Reader SDK without a valid license or with a tempor
 
 With a temporary license, the SDK provides 24 hours of usage for testing purposes and displays the following warning:
 
-![warning_info]({{site.dbr_web_assets}}warning-information.png)
+![Warning that a temporary license is in use for 24 hours]({{site.dbr_web_assets}}warning-information.png)
 
 **Expired License Warning**
 
 After the 24-hour period expires, the warning changes to indicate the license has expired, and scanning functionality is disabled:
 
-![expired_info]({{site.dbr_web_assets}}expired-information.png)
+![Message that the 24-hour temporary license expired]({{site.dbr_web_assets}}expired-information.png)
 
 **Solution**
 

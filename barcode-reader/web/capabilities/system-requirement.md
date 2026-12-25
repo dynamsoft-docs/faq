@@ -2,7 +2,7 @@
 layout: default-layout
 title: What are the system requirements for running the latest version of Dynamsoft Barcode Reader? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, JavaScript, system, requirement
-description: The system requirements for running the latest version of Dynamsoft Barcode Reader?
+description: The system requirements for running the latest version of Dynamsoft Barcode Reader.
 needAutoGenerateSidebar: false
 ---
 
