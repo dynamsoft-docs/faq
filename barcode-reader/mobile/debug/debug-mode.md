@@ -12,13 +12,13 @@ If you are experiencing app crashes in your own application or you’ve come acr
 
 This next section will explain how to toggle on debug mode on the demo app, and will then dive into how to collect crash logs and/or image samples.
 
-1. From the home screen, go to Advanced Scan.
+1. From the home screen, go to Any Codes.
 
-    <img src="{{site.dbr_mobile_assets}}any_codes.png" alt="Home screen"  width="50%" height="50%">
+    <img src="{{site.dbr_mobile_assets}}any_codes.png" alt="Home screen with Any Codes selected"  width="50%" height="50%">
 
 2. Tap the settings icon at the top-right corner.
 
-    <img src="{{site.dbr_mobile_assets}}any_codes_setting.png" alt="Advanced scan"  width="50%" height="50%">
+    <img src="{{site.dbr_mobile_assets}}any_codes_setting.png" alt="Settings icon at the top-right corner of Any Codes"  width="50%" height="50%">
 
 3. Tap Debug Mode to see the drop-down list.
 
@@ -34,7 +34,7 @@ If you are encountering an app crash caused by Dynamsoft Barcode Reader or Dynam
 
 2. After Crash Logger is toggled on, please go ahead and scan codes until you reproduce the crash issue.
 
-3. After the app crashes, re-open the BarcodeScannerX app and go to Advanced Scan -> settings. Tap the "Share" button to share the log files with the [Dynamsoft support team](https://www.dynamsoft.com/contact/?ver=latest).
+3. After the app crashes, re-open the BarcodeScannerX app and go to Any Codes -> settings. Tap the "Share" button to share the log files with the [Dynamsoft support team](https://www.dynamsoft.com/contact/?ver=latest).
 
     <img src="{{site.dbr_mobile_assets}}crash_share.jpg" alt="Crash share"  width="50%" height="50%">
 
@@ -46,9 +46,9 @@ If you are having trouble reading barcodes, you should use the Image Cropper to 
 
     <img src="{{site.dbr_mobile_assets}}image_cropper_toggle.jpg" alt="Image crop toggle on"  width="50%" height="50%">
 
-2. After Image Cropper is toggled on, an image crop icon will show up at the bottom left of Advanced Scan.
+2. After Image Cropper is toggled on, an image crop icon will show up at the bottom left of Any Codes.
 
-    <img src="{{site.dbr_mobile_assets}}crop.jpg" alt="crop"  width="50%" height="50%">
+    <img src="{{site.dbr_mobile_assets}}crop.jpg" alt="Image crop icon"  width="50%" height="50%">
 
 3. Tap the image crop icon to crop and share the original frames with the [Dynamsoft support team](https://www.dynamsoft.com/contact/?ver=latest). Our support team will investigate the video frames and get back to you with a solution as soon as possible.
 
