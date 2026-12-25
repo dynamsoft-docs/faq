@@ -27,6 +27,10 @@ Dynamsoft.DBR.BarcodeReaderModule.getVersion()
 ```
 - If you are using the library via npm or yarn, then you can check the installed version of the package via
 ```bash
+npm list dynamsoft-barcode-reader-bundle
+```
+If you installed the separate packages, use this command instead:
+```bash
 npm list dynamsoft-barcode-reader
 ```
 - If you are including the library via the CDN link, then the version number should be mentioned in that reference link.
