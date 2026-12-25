@@ -40,7 +40,7 @@ This version also adds:
 
 ## Save video frames
 
-In debug mode, you can save video frames for testing and analysis using the button in the top-right of the UI.
+In debug mode, you can save video frames for testing and analysis using the button in the top-right corner of the **Settings** panel.
 
 ---
 
