@@ -2,7 +2,7 @@
 layout: default-layout
 title: How to get a copy of Dynamsoft Barcode Reader JS deployable files (source code, etc.) ? - Dynamsoft Barcode Reader Web FAQs
 keywords: Dynamsoft Barcode Reader, FAQ, tech basic, deployable files
-description: How to get a copy of Dbr JS deployable files (source code, etc.) ?
+description: How to get a copy of DBR JS deployable files (source code, etc.) ?
 needAutoGenerateSidebar: false
 ---
 
