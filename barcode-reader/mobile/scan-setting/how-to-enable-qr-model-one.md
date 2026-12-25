@@ -15,19 +15,9 @@ Most QR codes today follow the **QR Code Model 2** standard. By default, **Barco
 ## 🔧 Steps to Enable QR Code Model 1
 
 1. Visit the [Dynamsoft Barcode Reader Online Demo](https://demo.dynamsoft.com/barcode-reader/){:target="_blank"}.
-2. Click **Advanced Settings**.
-
-   <div align="left">
-      <p><img src="{{site.dbr_mobile_assets}}advanced-settings.jpg" width="40%" alt="advanced settings"></p>
-   </div>
-
-3. In the settings, check the option **EnableQRCodeModel1** (you can modify any other settings as well).
-4. Click **Save Template**.
-
-   <div align="left">
-      <p><img src="{{site.dbr_mobile_assets}}save-template.jpg" width="40%" alt="save template"></p>
-   </div>
-
+2. In the **Settings** panel, click the **Advanced** tab.
+3. Expand **Barcode Decoding**, and turn on the option **EnableQRCodeModel1** (you can modify any other settings as well).
+4. Click the **Template** tab, and then click the **Download template** icon.
 5. Send your saved template to the [Dynamsoft Support Team](https://www.dynamsoft.com/contact/?ver=latest){:target="_blank"}.
 6. Our team will generate and send you a unique link for the configuration.
 7. In the **Any Codes** mode of BarcodeScannerX (on Android or iOS), tap **Import Template** and paste the link.
