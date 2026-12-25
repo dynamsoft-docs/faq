@@ -4,6 +4,7 @@ This article applies to:
 
 - Dynamsoft Barcode Reader (DBR) JavaScript SDK (`dynamsoft-barcode-reader-bundle`) 11.6.3000 and earlier
 - Dynamsoft Capture Vision (DCV) JavaScript SDK (`dynamsoft-capture-vision-bundle`) 3.6.3000 and earlier
+- MRZ Scanner JavaScript (`dynamsoft-mrz-scanner`) versions before 4.1.0. Version 4.0.0 uses DCV 3.4, and version 3.1.0 and earlier use DCV 3.2 or earlier.
 
 ## Summary
 
