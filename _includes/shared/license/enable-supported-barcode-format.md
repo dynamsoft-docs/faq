@@ -61,7 +61,7 @@ try {
    e.printStackTrace();
 }
 // View the complete list of supported barcode formats and their corresponding IDs here
-// https://www.dynamsoft.com/barcode-reader/docs/server/programming/java/api-reference/enum-barcode-format.html
+// https://www.dynamsoft.com/barcode-reader/docs/mobile/programming/android/api-reference/enum/barcode-format.html
 ```
 >
 ```python

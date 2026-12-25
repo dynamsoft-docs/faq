@@ -17,7 +17,7 @@ If you're noticing high battery consumption while using Dynamsoft Barcode Reader
 ### Non-continuous video scanning
 
 If scanning is only needed occasionally, be sure to stop the camera and barcode processing once the task is complete.  
-Call the appropriate method to stop capturing:
+Call `close` on the `CameraEnhancer` instance ([Android](https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/android/primary-api/camera-enhancer.html#close), [iOS](https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/ios/primary-api/camera-enhancer.html#close)) to stop the camera. Then call the appropriate method to stop capturing:
 
 - **Android**: [`stopCapturing`](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/android/api-reference/capture-vision-router/multiple-file-processing.html?product=dbr&lang=android#stopcapturing)  
 - **iOS**: [`stopCapturing`](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/ios/api-reference/capture-vision-router/multiple-file-processing.html?product=dbr&lang=objectivec-swift#stopcapturing)

@@ -82,20 +82,14 @@ const resetVideoWH = () => {
 cameraEnhancer.on("cameraChange", resetVideoWH);
 cameraEnhancer.on("resolutionChange", resetVideoWH);
 
-cameraView.createDrawingLayer(2); // layer ID depends on the product — see below
+cameraView.createDrawingLayer(); // part of the workaround
 
 // Normal startup routine, shown here only to indicate placement
 await cameraEnhancer.open();
 await cvRouter.startCapturing();
 ```
 
-The `createDrawingLayer` call is part of the workaround. Pass the layer ID for your product:
-
-| Product | Layer ID |
-|---|---|
-| Dynamsoft Barcode Reader (DBR) | 2 |
-| Mobile Document Scanner (MDS — DDN layer) | 1 |
-| MRZ Scanner (DLR layer) | 3 |
+The `createDrawingLayer` call is part of the workaround. It takes no arguments, so the call is the same for every product.
 
 ## Need more help?
 
