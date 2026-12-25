@@ -15,8 +15,9 @@ Yes — **Dynamsoft Barcode Reader supports reading barcodes from PDF files** (s
 - **JavaScript edition:** version 11.6.2000 and later read PDF files with [`captureMultiPages()`](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/single-image-processing.html#capturemultipages). Load a WebAssembly build with PDF support first, because the default `auto` setting does not select one:
 
 ```javascript
-// Set your license key first.
+// Set the Wasm type before any call that loads Wasm, such as initLicense() with executeNow.
 Dynamsoft.Core.CoreModule.wasmLoadOptions = { wasmType: "ml-simd-with-pdf" };
+// Set your license key here.
 await Dynamsoft.Core.CoreModule.loadWasm();
 const router = await Dynamsoft.CVR.CaptureVisionRouter.createInstance();
 // pdfFile is a Blob, for example from an <input type="file"> element.
