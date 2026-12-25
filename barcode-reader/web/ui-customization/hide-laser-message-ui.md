@@ -9,13 +9,13 @@ needAutoGenerateSidebar: false
 # How can I hide the laser bar and Dynamsoft message in the default UI of the BarcodeScanner?
 
 ## Version 10 and above
-To change the UI, you will need to use the CameraView from the `Camera Enhancer Module`
-For the laser, there is a direct API which you can reference, for other changes you need to either access via class or [customize your own ui](https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/user-guide/index.html#customize-the-ui).
+To change the UI, you will need to use the CameraView from the `Camera Enhancer Module`.
+For the laser, there is a direct API which you can reference. For other changes, you need to either access via class or [customize your own ui](https://www.dynamsoft.com/camera-enhancer/docs/web/programming/javascript/user-guide/index.html#customize-the-ui).
 
 ```javascript
-cameraView.setScanLaserVisible(false); //sets laser off, needs to be called after StartCapturing
+cameraView.setScanLaserVisible(false); //sets laser off, needs to be called after startCapturing
 //needs to either target the shadowRoot element like this or implement your own UI
-document.getElementById('div-ui-container').children[0].shadowRoot.querySelector('.dce-msg-poweredby').style.display='none'
+cameraView.getUIElement().shadowRoot.querySelector('.dce-msg-poweredby').style.display='none'
 ```
 
 ## Version 9 
