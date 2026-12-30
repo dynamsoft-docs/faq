@@ -9,7 +9,8 @@ needAutoGenerateSidebar: false
 # Can Barcode Reader SDK read PDF files? Do I need to pay for this feature?
 
 Yes — **Dynamsoft Barcode Reader supports reading barcodes from PDF files** in most editions (see the official [Features](https://www.dynamsoft.com/barcode-reader/features/#Decode-Barcodes) page).  
-The **only exceptions** are the **JavaScript edition** and the **Mobile edition**, which currently do **not** support PDF decoding.
+The **only exception** is the **Mobile edition**, which currently does **not** support PDF decoding.  
+The **JavaScript edition** supports PDF files from version 11.6.2000, using the [`captureMultiPages()`](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/single-image-processing.html?product=dbr&lang=javascript#capturemultipages) method.
 
 ### Do I need an extra license to read PDF files?
 No. **Reading from PDF files does not require any additional license**. It is fully included in the standard SDK license.
