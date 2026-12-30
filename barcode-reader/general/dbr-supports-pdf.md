@@ -9,7 +9,7 @@ needAutoGenerateSidebar: false
 # Can Barcode Reader SDK read PDF files? Do I need to pay for this feature?
 
 Yes — **Dynamsoft Barcode Reader supports reading barcodes from PDF files** in most editions (see the official [Features](https://www.dynamsoft.com/barcode-reader/features/#Decode-Barcodes) page).  
-The **only exception** is the **Mobile edition**, which currently does **not** support PDF decoding.  
+The **Android** and **iOS** editions read PDF files with `FileFetcher` ([Android](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/android/api-reference/utility/file-fetcher.html?product=dbr&lang=android), [iOS `DSFileFetcher`](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/ios/api-reference/utility/file-fetcher.html?product=dbr&lang=objc,swift)). From version 11.6.1000, they can also use [`captureMultiPages()`](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/android/api-reference/capture-vision-router/single-file-processing.html?product=dbr&lang=android#capturemultipagesfilepathtemplatename) on Android or [`captureMultiPagesFromFile`](https://www.dynamsoft.com/capture-vision/docs/mobile/programming/ios/api-reference/capture-vision-router/single-file-processing.html?product=dbr&lang=objc,swift#capturemultipagesfromfile) on iOS.  
 The **JavaScript edition** supports PDF files from version 11.6.2000, using the [`captureMultiPages()`](https://www.dynamsoft.com/capture-vision/docs/web/programming/javascript/api-reference/capture-vision-router/single-image-processing.html?product=dbr&lang=javascript#capturemultipages) method.
 
 ### Do I need an extra license to read PDF files?
